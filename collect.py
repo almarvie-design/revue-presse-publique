@@ -170,6 +170,8 @@ def main():
         if a["url"] in vus: continue
         vus.add(a["url"]); uniq.append(a)
     arts = uniq
+    # Pages techniques ou d'abonnement remontées par Google Actualités (ex. Politis : /api/logout/, titre « - Politis.fr »).
+    arts = [x for x in arts if not re.search(r"/(api|abo|login|logout)/", x["url"]) and not x["titre"].strip().startswith("- ")]
     # Dates futures ou absentes : on ne les mêle pas aux articles datés (elles faussaient « du jour »).
     sans_date = [a for a in arts if not a["date"]]
     arts = [a for a in arts if a["date"]]
@@ -185,6 +187,23 @@ def main():
     # Dépôt public : on ne publie jamais le texte intégral (droit d'auteur), seulement titre, lien, date, chapô.
     for a in arts:
         a.pop("texte", None); a.pop("texte_erreur", None)
+    # nouveautes.json : articles absents de la collecte précédente, cumulés sur 20 h (lecture du matin).
+    try:
+        prev = json.load(open("data/latest.json", encoding="utf-8")); prev_urls = {x["url"] for x in prev.get("articles", []) + prev.get("sans_date", [])}
+    except Exception:
+        prev, prev_urls = {}, set()
+    try:
+        pn = json.load(open("data/nouveautes.json", encoding="utf-8"))
+        garde = (now - dt.datetime.fromisoformat(pn["genere"])) < dt.timedelta(hours=20)
+    except Exception:
+        pn, garde = {}, False
+    actuels = {x["url"]: x for x in arts + sans_date}
+    nouv = {u: x for u, x in actuels.items() if u not in prev_urls}
+    if garde:
+        for x in pn.get("articles", []):
+            if x["url"] in actuels: nouv.setdefault(x["url"], actuels[x["url"]])
+    json.dump({"genere": now.isoformat(), "nb": len(nouv), "premiere_collecte": not prev_urls, "articles": list(nouv.values())},
+              open("data/nouveautes.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"genere": now.isoformat(), "jours": JOURS, "nb_articles": len(arts), "nb_flux": len(items), "nb_erreurs": len(errors), "nb_sans_date": len(sans_date), "articles": arts, "sans_date": sans_date, "errors": errors},
               open("data/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{len(arts)} articles, {len(errors)} flux en erreur sur {len(items)}")
