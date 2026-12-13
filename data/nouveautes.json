@@ -1,22 +1,1000 @@
 {
- "genere": "2026-12-13T06:36:04.030783+00:00",
- "nb": 230,
+ "genere": "2026-12-13T10:17:50.947233+00:00",
+ "nb": 293,
  "premiere_collecte": false,
  "articles": [
   {
    "src": "franceinfo",
-   "titre": "Présidentielle 2027 : \"Je suis la candidate de cette civilisation à la française\", lance Natacha Polony lors de son premier meeting de campagne",
-   "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html#xtor=RSS-3-%5Bpolitique%5D",
-   "date": "2026-12-13T07:30:37+01:00",
-   "resume": "La journaliste s'est lancée dans la course à la présidentielle. Elle réunit ses soutiens à Paris samedi, s'indignant contre \"la disparition du bien commun\".",
+   "titre": "\"Chaque jour qui passe\" rend la primaire de la droite et du centre \"moins probable\", estime David Lisnard",
+   "url": "https://www.franceinfo.fr/elections/chaque-jour-qui-passe-rend-la-primaire-de-la-droite-et-du-centre-moins-probable-estime-david-lisnard_8327472.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T11:15:02+01:00",
+   "resume": "Le maire de Cannes et candidat à l'Elysée tient son premier grand meeting de campagne dimanche à Lyon.",
+   "pay": false
+  },
+  {
+   "src": "Mediapart",
+   "titre": "S’éloigner de l’Otan en 2027? La fausse bonne solution",
+   "url": "https://www.mediapart.fr/journal/politique/131226/s-eloigner-de-l-otan-en-2027-la-fausse-bonne-solution",
+   "date": "2026-12-13T11:01:29+01:00",
+   "resume": "Alors que Donald Trump a radicalisé la politique étrangère des États-Unis, la question ancienne du maintien de la France dans l’Alliance atlantique se pose à nouveau dans la campagne présidentielle. Un départ unilatéral risque cependant d’affaiblir Paris.",
+   "pay": true
+  },
+  {
+   "src": "La Croix",
+   "titre": "Présidentielle : les Écologistes se rallient à Jean-Luc Mélenchon",
+   "url": "https://www.la-croix.com/politique/presidentielle-les-ecologistes-choisissent-se-rallient-a-jean-luc-melenchon-20261213",
+   "date": "2026-12-13T10:57:41+01:00",
+   "resume": "Les adhérents des Écologistes ont approuvé, dimanche 13 décembre, à 67 % l’accord de coalition avec La France insoumise, lors d’une consultation à la participation record.",
+   "pay": true
+  },
+  {
+   "src": "franceinfo",
+   "titre": "Les militants des Ecologistes approuvent à 67% le ralliement à Jean-Luc Mélenchon pour la présidentielle",
+   "url": "https://www.franceinfo.fr/elections/les-militants-des-ecologistes-approuvent-a-67-le-ralliement-a-jean-luc-melenchon-pour-la-presidentielle_8327481.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T10:57:00+01:00",
+   "resume": "La patronne des Ecologistes Marine Tondelier était favorable à l'approbation de l'accord de coalition conclu le 30 novembre avec La France insoumise.",
    "pay": false
   },
   {
    "src": "ici (ex-France Bleu)",
-   "titre": "Biathlon : après une contestation suédoise, Éric Perrot rétrogradé à la 4e place de la poursuite au Grand-Bornand",
-   "url": "https://www.ici.fr/auvergne-rhone-alpes/haute-savoie-74/le-grand-bornand/biathlon-apres-une-contestation-suedoise-eric-perrot-retrograde-a-la-4e-place-de-la-poursuite-au-grand-bornand-4168497?at_medium=lien_RSS&at_locale=56",
+   "titre": "Présidentielle 2027 : qui sont les candidats déclarés ?",
+   "url": "https://www.ici.fr/infos/politique/presidentielle-2027-qui-sont-les-candidats-declares-1598133?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T10:49:13+01:00",
+   "resume": "Les Français seront appelés à élire leur nouveau président de la République les dimanches 18 avril et 2 mai 2027. De nombreux candidats sont sur la ligne de départ à gauche, mais sont plus limités à droite ou dans le bloc central. Voici les personnalités politiques officiellement déclarées.",
+   "pay": false
+  },
+  {
+   "src": "Courrier international",
+   "titre": "Luisa Corradini, journaliste argentine : “La différence entre Lisnard et Milei est abyssale”",
+   "url": "https://www.courrierinternational.com/article/entretien-luisa-corradini-journaliste-argentine-la-difference-entre-lisnard-et-milei-est-abyssale_294903",
+   "date": "2026-12-13T10:46:58+01:00",
+   "resume": "Le maire de Cannes et candidat à la présidentielle en France tiendra son premier grand meeting de campagne, ce dimanche 13 décembre à Lyon. Les médias français et internationaux n’hésitent pas à le comparer au président argentin, mais ce parallèle a-t-il un sens ? L’analyse de Luisa Corradini, correspondante à Paris du quotidien de Buenos Aires “La Nación”.",
+   "pay": true
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Présidentielle 2027 : les militants écologistes votent en faveur d'un ralliement à Jean-Luc Mélenchon",
+   "url": "https://www.ici.fr/infos/politique/presidentielle-2027-les-ecologistes-votent-pour-un-ralliement-a-jean-luc-melenchon-8066673?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T10:46:24+01:00",
+   "resume": "Les militants écologistes ont voté à 67% en faveur d'un ralliement à Jean-Luc Mélenchon pour l'élection présidentielle et les législatives. Un peu plus de 12.000 adhérents étaient invités depuis jeudi à voter pour ou contre l'accord de coalition trouvé entre La France insoumise et Les Écologistes.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo",
+   "titre": "Jean-Christophe Mitterrand, fils aîné de l'ancien président de la République, meurt à 79 ans",
+   "url": "https://www.franceinfo.fr/politique/francois-mitterrand/le-fils-aine-de-francois-mitterrand-jean-christophe-meurt-a-79-ans_8327457.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T10:42:05+01:00",
+   "resume": "Il avait été journaliste puis conseiller aux affaires africaines de son père à l'Elysée, avant d'être condamné dans l'affaire de l'Angolagate.",
+   "pay": false
+  },
+  {
+   "src": "Mediapart",
+   "titre": "Des luttes, des guitares, des fanzines: portrait des riot grrrls",
+   "url": "https://www.mediapart.fr/journal/culture-et-idees/131226/des-luttes-des-guitares-des-fanzines-portrait-des-riot-grrrls",
+   "date": "2026-12-13T10:24:18+01:00",
+   "resume": "Issues de la culture underground, les riot grrrls ne forment pas seulement un courant musical né dans les années 1990, mais une manière de mener la lutte. À travers «Riot grrrls. Une jeunesse puzzle», illustré par Nine Antico, Manon Labry raconte leur histoire époustouflante.",
+   "pay": true
+  },
+  {
+   "src": "franceinfo",
+   "titre": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+   "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/la-dynamique-sondagiere-de-david-lisnard-la-campagne-presidentielle-en-outre-mer-le-budget-2027-le-8h30-franceinfo-d-othman-nasrou_8282969.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T10:16:01+01:00",
+   "resume": "Le secrétaire général des Républicains, soutien de Bruno Retailleau, était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "EN DIRECT, présidentielle 2027 : les militants des Ecologistes choisissent de soutenir Jean-Luc Mélenchon, avec 67 % des voix",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-les-militants-des-ecologistes-choisissent-de-soutenir-jean-luc-melenchon-avec-67-des-voix_6821351_823448.html",
+   "date": "2026-12-13T10:10:41+01:00",
+   "resume": "Les adhérents écologistes ont approuvé ce dimanche l’accord de coalition signé avec LFI, à l’issue d’un vote qui atteint une participation de 75 %.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Potamos, une tarverne grecque sur les hauteurs de Belleville",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-coup-de-coeur-de-francois-regis-gaudry/le-coup-de-coeur-de-francois-regis-gaudry-du-dimanche-13-decembre-2026-7572320",
+   "date": "2026-12-13T10:10:00+00:00",
+   "resume": "Un nouveau restaurant où François-Régis Gaudry s'est franchement régalé. La cheffe Marie Bescond-Kophidès lui a confié sa recette d'un délicieux gâteau grec à l'orange",
+   "pay": false
+  },
+  {
+   "src": "Là-bas si j'y suis",
+   "titre": "Gérard, à ta mémoire, on ira chez Omar, ton couscous et sa semoule si fine…",
+   "url": "https://la-bas.org/10338",
+   "date": "2026-12-13T10:06:00+00:00",
+   "resume": "La gauche de gauche perd son plus formidable battant et LÀ-BAS perd un formidable copain. « Inépuisable fidélité à l'idéal révolutionnaire du socialisme » . Ça fait pierre tombale mais, en une phrase, Mélenchon a résumé le bonhomme. Il faut ajouter l'érudition, l'humour, le bonheur de lutter et le génial tribun. Continuer la lecture…",
+   "pay": false
+  },
+  {
+   "src": "Libération",
+   "titre": "EN DIRECT – Présidentielle 2027 : La France insoumise «salue le choix historique» des Ecologistes de rejoindre Mélenchon",
+   "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+   "date": "2026-12-13T10:05:47+00:00",
+   "resume": "Un peu plus de 12 000 adhérents écolos étaient invités jusqu’à 9 heures ce dimanche, à voter pour ou contre l’accord de coalition entre les deux partis pour la présidentielle et les législatives à venir.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Les gâteaux maison d'Alice Roca",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/on-va-deguster/on-va-deguster-du-dimanche-13-decembre-2026-9894698",
+   "date": "2026-12-13T10:04:40+00:00",
+   "resume": "Les recettes d’une créatrice culinaire inspirée et engagée qui fait des étincelles au rayon tartes, cakes, brownies et autres gâteaux régionaux",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html",
+   "date": "2026-12-13T10:03:22+01:00",
+   "resume": "L’administration fédérale avait demandé en novembre la fermeture de l’East Potomac Park, que le président souhaite réaménager pour en faire un site à même d’accueillir des compétitions de haut niveau.",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "A l'épreuve des attentes, Gadi Eisenkot a-t-il le droit à l'erreur ?",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/l-esprit-public/a-l-epreuve-des-attentes-gadi-eisenkot-a-t-il-le-droit-a-l-erreur-7898528",
+   "date": "2026-12-13T10:01:00+00:00",
+   "resume": "À la tête d'une coalition minoritaire et hétéroclite, le nouveau Premier ministre israélien ouvre un chapitre décisif entre enquête sur le 7 octobre, réformes institutionnelles, violence des colons et avenir de Gaza et du Liban. Gadi Eisenkot pourra-t-il sortir Israël de l'impasse ?",
+   "pay": false
+  },
+  {
+   "src": "L'Humanité",
+   "titre": "Les écologistes approuvent l’accord avec LFI : Marine Tondelier se retire au profit de Jean-Luc Mélenchon",
+   "url": "https://www.humanite.fr/politique/jean-luc-melenchon/les-ecologistes-approuvent-laccord-avec-lfi-marine-tondelier-se-retire-au-profit-de-jean-luc-melenchon",
+   "date": "2026-12-13T10:00:00+00:00",
+   "resume": "Avec 67 % des suffrages, les militants écologistes ont ratifié l’accord avec LFI et le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon.",
+   "pay": true
+  },
+  {
+   "src": "Blast",
+   "titre": "L'utopie et le deuil : V. ou le souvenir d'enfance, Benjamin Fondane, Martine Broda, Claude Sernet",
+   "url": "https://www.blast-info.fr/articles/2026/l-utopie-et-le-deuil-v-ou-le-souvenir-d-enfance-benjamin-fondane-martine-broda-claude-sernet--HsnqkxURqWlcwe8pq8rNg",
+   "date": "2026-12-13T10:00:00+00:00",
+   "resume": "",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "A l'épreuve des attentes, Eisenkot a-t-il le droit à l'erreur ?/La guerre en Ukraine : la faute à l'Europe, dit Poutine!",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/l-esprit-public/a-l-epreuve-des-attentes-eisenkot-a-t-il-le-droit-a-l-erreur-la-guerre-en-ukraine-la-faute-a-l-europe-dit-poutine-4602176",
+   "date": "2026-12-13T10:00:00+00:00",
+   "resume": "Gadi Eisenkot vient d'être élu Premier ministre d'Israël. A la tête d'une fragile coalition minoritaire, que pourra-t-il faire ? Dissuasion nucléaire, tensions avec l'Europe, guerre en Ukraine, présidentielle française : retour sur les enjeux du discours annuel de Vladimir Poutine du 10 décembre.",
+   "pay": false
+  },
+  {
+   "src": "Mediapart",
+   "titre": "Accusé de viols, l’avocat Juan Branco obtient un non-lieu, les plaignantes font appel",
+   "url": "https://www.mediapart.fr/journal/france/131226/accuse-de-viols-l-avocat-juan-branco-obtient-un-non-lieu-les-plaignantes-font-appel",
+   "date": "2026-12-13T09:56:18+01:00",
+   "resume": "L’avocat Juan Branco, qui était poursuivi pour viols sur deux femmes et agression sexuelle sur une troisième, a obtenu vendredi un non-lieu. Les trois plaignantes dans ce dossier ont fait appel.",
+   "pay": true
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Budget : \"plus de la moitié\" de l'effort supplémentaire de 4 milliards d'euros reposera sur l'État et ses opérateurs",
+   "url": "https://www.ici.fr/infos/politique/budget-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-reposera-sur-l-etat-et-ses-operateurs-4164843?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T09:40:40+01:00",
+   "resume": "Le ministre de l'Économie Roland Lescure a détaillé ce samedi les efforts pour atteindre l'objectif des 5% de déficit dans le budget 2027. Ces efforts reposeront en grande partie sur l'État, avec plusieurs milliers de suppressions de postes annoncées.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo",
+   "titre": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T09:40:28+01:00",
+   "resume": "Edouard Geffray, interrogé dimanche sur France Inter, indique par ailleurs que \"330 membres du personnel et plus de 600 élèves\" ont été blessés depuis le début du mouvement.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo",
+   "titre": "\"Si le budget n'est pas attribué, je n'ai pas les 400 000 heures de rattrapage\", prévient le ministre de l'Éducation nationale après trois mois de mobilisation des lycéens",
+   "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/si-le-budget-n-est-pas-attribue-je-n-ai-pas-les-400-000-heures-de-rattrapage-previent-le-ministre-de-l-education-nationale-apres-trois-mois-de-mobilisation-des-lyceens_8185382.html#xtor=RSS-3-%5Bsociete%5D",
+   "date": "2026-12-13T09:40:28+01:00",
+   "resume": "Edouard Geffray, interrogé dimanche sur France Inter, indique par ailleurs que \"330 membres du personnel et plus de 600 élèves\" ont été blessés depuis le début du mouvement.",
+   "pay": false
+  },
+  {
+   "src": "CNews",
+   "titre": "Présidentielle 2027 : David Lisnard, en pleine ascension dans les sondages, voit la primaire à droite s'éloigner",
+   "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-david-lisnard-en-pleine-ascension-dans-les-sondages-voit-la",
+   "date": "2026-12-13T09:38:13+00:00",
+   "resume": "Présidentielle 2027 : David Lisnard, en pleine ascension dans les sondages, voit la primaire à droite s'éloigner CNews",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEl5VnI4YTE1bU1VZTA3NEdOMkZjZ1c0bHlUcnFGbGRyMnpDajZ6Q2dFWEtNWVVBWFZfMDQwTlVoMnJPTmxxV0pvVXdBRDN6S1JxOHFXa0hXQjJGTTk5THctNEpWVTM2NFMwMGMwc0NGT1ZRYWR6MDNsUXc5UURCbGZ5cExKcC1kYTE0M21qcURneFZ5Tmw2UkVaSm9sSndMX0V4MFA3YzZpNUlLb3JGcXRyaVgwRlNRc0E?oc=5",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Affaire Marion Wagon : le père de la fillette disparue en 1996 en appelle à Emmanuel Macron pour débloquer l'enquête",
+   "url": "https://www.ici.fr/nouvelle-aquitaine/lot-et-garonne-47/agen/affaire-marion-wagon-le-pere-de-la-fillette-disparue-en-1996-en-appelle-a-emmanuel-macron-pour-debloquer-l-enquete-3242073?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T09:35:17+01:00",
+   "resume": "Le père de Marion Wagon, petite fille disparue il y a trente ans près d'Agen, appelle ce dimanche Emmanuel Macron à comparer l'ADN de sa fille à une base de données nationale, ce qui n'est pas permis par la loi pour le moment, d'après lui. Michel Wagon dénonce un \"blocage débile\".",
+   "pay": false
+  },
+  {
+   "src": "Mediacités",
+   "titre": "Les fascistes n’ont jamais compté les étoiles",
+   "url": "https://www.mediacites.fr/breve/livre/toulouse/2026/12/13/les-fascistes-nont-jamais-compte-les-etoiles/",
+   "date": "2026-12-13T09:30:27+00:00",
+   "resume": "La romancière et anthropologue d'origine palestinienne, Yara El-Ghadban, et le poète et éditeur haïtien Rodney Saint-Éloi publient un échange épistolaire dans lequel ils racontent leur résistance joyeuse face à la noirceur du monde.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Yasmina Réza, Jean-Paul Dubois, Caroline Hinault, Jo Nesbø...quels sont les livres à lire cette semaine ?",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-masque-et-la-plume/le-masque-et-la-plume-du-dimanche-13-decembre-2026-9451836",
+   "date": "2026-12-13T09:12:40+00:00",
+   "resume": "Cette semaine, les critiques décortiquent \"Chacun\" de Jean-Paul Dubois, un cardiologue à la recherche de sa femme disparue, \"Lazar\" de Nelio Biedermann, saga hongroise d'un jeune Suisse, ou encore le polar de Jo Nesbø, \"Un loup dans la ville\", où un sniper sème la terreur à Minneapolis.",
+   "pay": false
+  },
+  {
+   "src": "Libération",
+   "titre": "Présidentielle 2027 : les militants écologistes valident l’alliance avec Jean-Luc Mélenchon",
+   "url": "https://www.liberation.fr/politique/presidentielle-2027-les-militants-ecologistes-valident-lalliance-avec-jean-luc-melenchon-20261213_Q7TN3WRIZNEH5GG5JO3YB2NVPQ/",
+   "date": "2026-12-13T09:12:27+00:00",
+   "resume": "Sans surprise, les adhérents du parti dirigé par Marine Tondelier ont voté pour l’accord de coalition avec les insoumis à 67 % de voix, a annoncé le mouvement sur ses réseaux sociaux ce dimanche 13 décembre.",
+   "pay": true
+  },
+  {
+   "src": "Le Journal des Français",
+   "titre": "Lisnard juge la primaire de la droite « moins probable »",
+   "url": "https://lejdf.fr/lisnard-juge-la-primaire-de-la-droite-moins-probable-f41d96/",
+   "date": "2026-12-13T09:02:11+00:00",
+   "resume": "Lisnard juge la primaire de la droite « moins probable » Le Journal des Français",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONTNTTWJOalgtVnEwSXk5aG1lNUxFQVdsWUo4TXZoWDY4R29SQUdqRFdLWi1ZQnhHSzkwWUZjaUpzVTdUQ0dPZS1pUjNJVnBDZ2lfOGNianVMc3h3NVlfT01fTG5ESXEtb0x6R2JZbmFfUGc0emluZXZ0eWFNZFI4cHh3Yw?oc=5",
+   "pay": false
+  },
+  {
+   "src": "L'Indépendant",
+   "titre": "Présidentielle 2027 : \"Chaque jour qui passe la rend moins probable, le refus d'Édouard Philippe aussi\"… David Lisnard pessimiste sur la tenue d'une primaire de la droite",
+   "url": "https://www.lindependant.fr/2026/12/13/presidentielle-2027-chaque-jour-qui-passe-la-rend-moins-probable-le-refus-dedouard-philippe-aussi-david-lisnard-pessimiste-sur-la-tenue-dune-primaire-13701082.php",
+   "date": "2026-12-13T09:01:00+00:00",
+   "resume": "Présidentielle 2027 : \"Chaque jour qui passe la rend moins probable, le refus d'Édouard Philippe aussi\"… David Lisnard pessimiste sur la tenue d'une primaire de la droite L'Indépendant",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdHpHY0NjVDJaV3lQQTY4dGYtby1vZGVwU05OTzJuSWZrY2NUdWNGcVpIR1dacTc0b1VwWklQRVNSY0R1UERhbjQ2NTQ3aUxKZ09tdl9jcmx5N0d4YWlOY3l0X0lZSWh5R3BIU2dad1RwSVkzU1dzWU5YYVRabmxXcmZVcC1qOFZpWDk1bGZoMFlmUGF5TjIxaHNhRkpyczZoYl9DdWIwWVR3RU9EOWdTMjloSVlnbEdhWmxZdHd1N0VHaHBONzZ1anpMbTJOaXZzZTU3ampJTjRmNmowVXBZeTRSdEltTDVPVWN0S29OZ053c0txbVpXNzdiUm9lbG8tN1JSOFJYSkwwd2tOTVlneUZSWDU3c0NzbkFBS0o3b2wtdWZrSDJBWQ?oc=5",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Six beaux livres de photographie sélectionnés par « Le Monde des livres » pour Noël : Luce Lebart, George Harrison, Guillaume Herbaut…",
+   "url": "https://www.lemonde.fr/livres/article/2026/12/13/six-beaux-livres-de-photographie-selectionnes-par-le-monde-des-livres-pour-noel-luce-lebart-george-harrison-guillaume-herbaut_6821361_3260.html",
+   "date": "2026-12-13T09:00:10+01:00",
+   "resume": "Les nuages et la photographie ont une histoire, un Beatle photographe (un autre), vingt-cinq ans de photojournalisme… Des journalistes du « Monde » vous proposent, pour les fêtes, leurs choix de beaux livres de photographie.",
+   "pay": true
+  },
+  {
+   "src": "L'Humanité",
+   "titre": "Zelda, « Conquêtes sociales », « Toy Battle »… Notre sélection de jeux pour les Fêtes",
+   "url": "https://www.humanite.fr/culture-et-savoir/culture/zelda-conquetes-sociales-toy-battle-notre-selection-de-jeux-pour-les-fetes",
+   "date": "2026-12-13T09:00:00+00:00",
+   "resume": "Redécouvrir les grandes conquêtes sociales, travailler sa culture générale, passer des heures sur Zelda… Quelques conseils jeux pour les fêtes.",
+   "pay": true
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "Le 10/14 du dimanche 13 décembre 2026",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-10-14-du-week-end/le-10-14-du-dimanche-13-decembre-2026-8460925",
+   "date": "2026-12-13T09:00:00+00:00",
+   "resume": "",
+   "pay": false
+  },
+  {
+   "src": "STUP.MEDIA",
+   "titre": "Troisième journaliste blessé par la police en couvrant les mobilisations pour Stup.media",
+   "url": "https://stup.media/troisieme-journaliste-blesse-par-la-police-en-couvrant-les-mobilisations-pour-stup-media/",
+   "date": "2026-12-13T08:58:00+00:00",
+   "resume": "Un policier à moto qui percute, un tir de LBD dans la cuisse, une charge au bouclier qui projette au sol. Depuis le début des mobilisations lycéennes, trois journalistes qui couvraient le mouvement pour stup.media ont été blessés par les forces de l'ordre.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Calendrier de l'Avent : découvrez les belles histoires de l'année 2026 racontées sur ICI",
+   "url": "https://www.ici.fr/infos/insolite/calendrier-de-l-avent-decouvrez-les-belles-histoires-de-l-annee-2026-racontees-sur-ici-9111213?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T08:53:49+01:00",
+   "resume": "Tout le mois de décembre, ICI vous propose de (re)découvrir des histoires drôles, positives, qui ont été racontées en 2026 sur ici.fr, en ouvrant chaque jour notre calendrier de l'Avent. Ce samedi 12 décembre, on vous raconte comment ce chaton a été sauvé des mégafeux en Gironde cet été.",
+   "pay": false
+  },
+  {
+   "src": "https://www.parlons-politique.fr/",
+   "titre": "Gabriel Attal face au choix du centre et de la droite : poursuivre sa campagne ou miser sur une primaire commune",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVUkwZzdLZ3lvNUhSMU9Ic1BCalg5ZWdVc3JnYWRzUHhhSlMyNXR4SUZVMmxzQVdUVDNNZUxQOG1aWWlwa0FVblB4dEJYVmlpdUpWaXlGN3pqTW9hc3RURHlXaW5oa2dNazU2TVgwME1udHdPQUdINUY4T3d0VER4S3QtMEFBdHROeHQtaFpzUFV4TWNBTXFQak50OTNPVHRncUh6OWtaQmZnRHFPVE5oSUtkS0U1ei1IWGZoMnZKeXhRZFBURUZiZDNrRFRXMUJLWjNVMzhyS0l3VGtSUGxEd2F3bm04cU9EY0lEdDZpMTRhdw?oc=5",
+   "date": "2026-12-13T08:50:51+00:00",
+   "resume": "Gabriel Attal face au choix du centre et de la droite : poursuivre sa campagne ou miser sur une primaire commune https://www.parlons-politique.fr/",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "pay": false
+  },
+  {
+   "src": "Courrier international",
+   "titre": "Après huit jours de traque, “le tigre mangeur d’hommes” capturé vivant",
+   "url": "https://www.courrierinternational.com/article/inde-apres-huit-jours-de-traque-le-tigre-mangeur-d-hommes-capture-vivant_295188",
+   "date": "2026-12-13T08:50:07+01:00",
+   "resume": "Un tigre du Bengale qui s’était échappé d’un zoo dans l’est de l’Inde le 5 décembre a été capturé vivant dimanche matin. Des centaines de personnes mais aussi des éléphants avaient été mobilisés pour le retrouver. En août, tenu responsable de la mort de deux ouvriers agricoles, il avait été attrapé une première fois.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "L’Orient-La Nuit : journal d’une vie sous les bombes",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/recto-verso/verso-invite-3-du-dimanche-13-decembre-2026-1794350",
+   "date": "2026-12-13T08:47:00+00:00",
+   "resume": "Rima Abdul-Malak, directrice de L'Orient-Le Jour et ancienne ministre de la Culture, présente le podcast \"L'Orient-La Nuit\" dont la deuxième saison débute en janvier.",
+   "pay": true
+  },
+  {
+   "src": "franceinfo",
+   "titre": "Emmanuel Macron achève sa visite aux Antilles, entre mea culpa et nouvelles promesses",
+   "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-acheve-sa-visite-aux-antilles-entre-mea-culpa-et-nouvelles-promesses_8327394.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T08:45:55+01:00",
+   "resume": "Alors que Marine Le Pen et Jean-Luc Mélenchon sont en déplacement dans les Outre-mer pour la présidentielle, le chef de l’État retrouve le contact avec la population à Marie-Galante, sur fond de difficultés persistantes dans les territoires ultramarins.",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Disparition de Marion Wagon : le père demande à Emmanuel Macron l’intégration de l’ADN de sa fille au fichier national automatisé des empreintes génétiques",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/disparition-de-marion-wagon-le-pere-demande-a-emmanuel-macron-l-integration-de-l-adn-de-sa-fille-au-fichier-national-automatise-des-empreintes-genetiques_6821360_3224.html",
+   "date": "2026-12-13T08:45:21+01:00",
+   "resume": "Michel Wagon se dit contraint de lancer un appel au président de la République en raison de l’absence de décret d’application de la loi qui prévoit l’enregistrement au fichier national des empreintes génétiques des victimes de crimes non élucidés.",
+   "pay": true
+  },
+  {
+   "src": "Yahoo Actualités",
+   "titre": "Présidentielle 2027: David Lisnard estime que \"chaque jour qui passe\" rend une primaire \"moins probable\"",
+   "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-2027-david-lisnard-estime-084500038.html",
+   "date": "2026-12-13T08:45:00+00:00",
+   "resume": "Présidentielle 2027: David Lisnard estime que \"chaque jour qui passe\" rend une primaire \"moins probable\" Yahoo Actualités",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmVMMzgweEEtZFdkaFhoRW55RWEtenJ5T18tS3dRdWR2bjd6Zmx0SmJucjlEVEp4MDRqMlZRaEpvdFdwS3BSRnc0SG9oZUp3N1ZmSHM4MHJ2LTdxSFRtZVpoZ2t1ZGxMdFAxT2ZEYU42N0R0c2JuNWtmdllJUmNIekF4OU5QR3N6YVZhdVc0WQ?oc=5",
+   "pay": false
+  },
+  {
+   "src": "BFM",
+   "titre": "Présidentielle 2027: David Lisnard estime que \"chaque jour qui passe\" rend une primaire \"moins probable\"",
+   "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-estime-que-chaque-jour-qui-passe-rend-une-primaire-moins-probable_AD-202612130162.html",
+   "date": "2026-12-13T08:45:00+00:00",
+   "resume": "Présidentielle 2027: David Lisnard estime que \"chaque jour qui passe\" rend une primaire \"moins probable\" BFM",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPcDN2cHJidmppMjU1UlBCbHN6V3I5dWtDNDd2YUxRT0lzLXZCNkZ6bDN5a0tlbzhUM25wMURFT3dlRVJ1ZHJXTzhiN1lMLWpDVW9KaUh5QXJZVlYwX0ZxQzkwRnVWUHV6VkRwQnl5Mk45WHRaWC00bS1RWmsydUF1NGRDOFZQU3RFUHRWR09WekN3MmhXNTNqNzAtajA3eVg5UUFEOTNIY21ZN0V5R3ZkZG1ocUJacVBKMkRiTnZXNEplVlpUSm02MUJQVktIeHBpU3NySGRYQXVtZUdyVVdVa2pTTTlhLWdMckRLUlpmcmo3MzRfQ2U4ejZWamhWTnBvY3FmRkhBM1U?oc=5",
+   "pay": false
+  },
+  {
+   "src": "RTS",
+   "titre": "Le nouvel horaire 2027 des CFF entre en vigueur lundi, sans chambardement majeur",
+   "url": "https://www.rts.ch/info/suisse/2026/article/horaire-cff-2027-les-principaux-changements-et-nouveautes-29436787.html?rts_source=rss_t",
+   "date": "2026-12-13T08:44:21+00:00",
+   "resume": "Le nouvel horaire des CFF entre en vigueur lundi 13 décembre. Les principales nouveautés concernent le renforcement des liaisons avec la France depuis l'Arc lémanique, la desserte du Châble et le raccordement d'Orbe au RER Vaud. Dans le même temps, les prix vont augmenter.",
+   "pay": false
+  },
+  {
+   "src": "France Culture",
+   "titre": "La Libre Pensée - « Fini de rire ! »",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/divers-aspects-de-la-pensee-contemporaine/la-libre-pensee-fini-de-rire-2761971",
+   "date": "2026-12-13T08:42:00+00:00",
+   "resume": "En compagnie de Matéo Larroque, réalisateur et Guillaume Meurice, humoriste.",
+   "pay": true
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "À Toulouse, des chercheurs participent à l'étude de milliers de poissons pour mesurer l’impact des activités humaines",
+   "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-occitanie-l-environnement/a-toulouse-des-chercheurs-participent-a-l-etude-de-milliers-de-poissons-pour-mesurer-l-impact-des-activites-humaines-6873815?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T08:32:30+01:00",
+   "resume": "Une étude internationale menée par des chercheurs, notamment toulousains, a analysé 9.000 espèces de poissons d’eau douce à travers le monde, et montre que les activités humaines comme la pêche ou l'aquariophilie privilégient certaines formes de poissons, parfois irremplaçables dans l'écosystème.",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "Emmanuel Macron aux Antilles",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/recto-verso/verso-le-grand-entretien-du-dimanche-13-decembre-2026-8811645",
+   "date": "2026-12-13T08:28:00+00:00",
+   "resume": "L'historien Pascal Blanchard explicite les enjeux stratégiques de la présence d'Emmanuel Macron, Jordan Bardella, et Jean-Luc Mélenchon, aux Antilles ces derniers jours.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "En deux mots par Nicolas Demorand du dimanche 13 décembre 2026",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/en-deux-mots/en-deux-mots-par-nicolas-demorand-du-dimanche-13-decembre-2026-9322635",
+   "date": "2026-12-13T08:26:00+00:00",
+   "resume": "",
+   "pay": true
+  },
+  {
+   "src": "Europe 1",
+   "titre": "Présidentielle : « chaque jour qui passe » rend la primaire « moins probable », estime Lisnard",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMFVxanhoam1ubDBON3lkcU5GZXplODJjUHVPMXBrWG9XWjZKZ0E5eXpVbW1nYW9BLUxNdDZTYUo1V2NpRGhEeElHeWdzdnljb3dCek1BVzM0U09mYTJ4Z2Q4ZnpLMDhBbkY4UWk4aTRSVmhMdjJvMzJUMVlHVTJUdmgzNHBodS1fbWxoXzhwT2t5MlFLYTZZVFJfMzBuMVBXOE4ybUVBQWVvTC0ydHcxaXMwYlJpbDBWYWRXNmpxSU5Gdw?oc=5",
+   "date": "2026-12-13T08:17:34+00:00",
+   "resume": "Présidentielle : « chaque jour qui passe » rend la primaire « moins probable », estime Lisnard Europe 1",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "pay": false
+  },
+  {
+   "src": "Télésambre",
+   "titre": "Réforme des APE : Les syndicats poursuivent leur mobilisation contre la réforme",
+   "url": "http://www.telesambre.be/info/economie/reforme-des-ape-les-syndicats-poursuivent-leur-mobilisation-contre-la-reforme/84622",
+   "date": "2026-12-13T08:17:00+00:00",
+   "resume": "Réforme des APE : Les syndicats poursuivent leur mobilisation contre la réforme Télésambre",
+   "mot": "manifestation 1er décembre syndicats",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmJfcVZnYUl3OGlKMHI2ejZuVXFtTHp3TTU5a1dmXzBwcHlaWVNVS3F3QjFqOC1TWTVhbXNRLW1fVVRSRFhQRUVTVGdiY2k3WnMwNVRhQUtUWjhhUFZWdEZEZHo0N2FBVHlJX0VyQ0tRQnBWRXl1LXZJX1BtdmlZeEFuUUZYdXJiXzBrRWR6UUdfTE9YSFgtOTA1SC1IM1hrLXlTODQxTDVCNldwQks4VmNwVGo3OEdEQmxhYkhoTQ?oc=5",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "Gadi Eisenkot Premier ministre : Israël tourne la page Netanyahou ?",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/recto-verso/verso-invite-1-du-dimanche-13-decembre-2026-5972228",
+   "date": "2026-12-13T08:13:00+00:00",
+   "resume": "Une discussion avec l'historien Vincent Lemire sur l'après-Netanyahou en Israël.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Nouveau premier ministre israélien, Emmanuel Macron aux Antilles et l'Orient-La Nuit au programme de Verso",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/recto-verso/verso-du-dimanche-13-decembre-2026-2152898",
+   "date": "2026-12-13T08:12:40+00:00",
+   "resume": "Vincent Lemire, Pascal Blanchard et Rima Abdul Malak sont les invités de ce dimanche.",
+   "pay": true
+  },
+  {
+   "src": "The Conversation France",
+   "titre": "Comment augmenter l’immigration ? La souveraineté au siècle des Lumières",
+   "url": "https://theconversation.com/comment-augmenter-limmigration-la-souverainete-au-siecle-des-lumieres-298047",
+   "date": "2026-12-13T08:06:38+00:00",
+   "resume": "Au siècle des Lumières, les souverains cherchaient des moyens efficaces pour attirer les étrangers. Leur vision de la souveraineté contraste avec la nôtre.",
+   "pay": false
+  },
+  {
+   "src": "Mediapart",
+   "titre": "Attentats antibasques: des archives inédites pointent vers l’ancien chef du gouvernement espagnol Felipe González",
+   "url": "https://www.mediapart.fr/journal/politique/131226/attentats-antibasques-des-archives-inedites-pointent-vers-l-ancien-chef-du-gouvernement-espagnol-felipe",
+   "date": "2026-12-13T08:03:07+01:00",
+   "resume": "Pour la première fois, des archives de la présidence de François Mitterrand mettent en cause Felipe González, chef du gouvernement socialiste espagnol, dans la vague d’attentats commis en France par les GAL entre 1983 et 1987. Informé, l’Élysée avait choisi la «prudence».",
+   "pay": true
+  },
+  {
+   "src": "L'Humanité",
+   "titre": "« Un ramassis de gauchistes » : les associations répondent aux attaques de Marine Le Pen",
+   "url": "https://www.humanite.fr/societe/associations/un-ramassis-de-gauchistes-les-associations-repondent-aux-attaques-de-marine-le-pen",
+   "date": "2026-12-13T08:01:00+00:00",
+   "resume": "Trois responsables d’organisation, Najat Vallaud-Belkacem (France Terre d’asile), Virginie Amieux (CCFD-Terre solidaire), Sarah Fayolle (Greenpeace France), prennent la parole pour s’opposer aux menaces de Marine Le Pen, qui entend couper les subventions publiques aux associations qu’elle considérerait comme politisées.",
+   "pay": true
+  },
+  {
+   "src": "Courrier international",
+   "titre": "La présidentielle française en pleine “stratégie attrape-tout” : une semaine de campagne vue de l’étranger",
+   "url": "https://www.courrierinternational.com/article/sacres-francais-la-presidentielle-francaise-en-pleine-strategie-attrape-tout-une-semaine-de-campagne-vue-de-l-etranger_294925",
+   "date": "2026-12-13T08:00:10+01:00",
+   "resume": "Cette semaine, dans notre newsletter consacrée à ce que la presse étrangère écrit de meilleur et de pire sur l’Hexagone : quelques pépites de la campagne électorale.",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Marco Fuchs, le PDG du fabricant de satellites OHB, symbole de la montée en puissance de l’Allemagne dans l’industrie spatiale",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/13/marco-fuchs-le-pdg-du-fabricant-de-satellites-ohb-symbole-de-la-montee-en-puissance-de-l-allemagne-dans-l-industrie-spatiale_6821357_3234.html",
+   "date": "2026-12-13T08:00:06+01:00",
+   "resume": "Le dirigeant de cette entreprise familiale installée à Brême, dans le nord du pays, est en train de s’imposer comme l’acteur central du rattrapage national du secteur par rapport à la France.",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "A l’Estaque, L’Ecole du feu réunit sinistrés et spécialistes pour « apprendre à vivre avec » le risque incendie",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/13/a-l-estaque-l-ecole-du-feu-reunit-sinistres-et-specialistes-pour-apprendre-a-vivre-avec-le-risque-incendie_6821356_3244.html",
+   "date": "2026-12-13T08:00:06+01:00",
+   "resume": "Un an et demi après le passage d’un brasier qui a ravagé 90 maisons dans le nord de Marseille, une initiative citoyenne accompagne les habitants déterminés à mieux prévenir et apprivoiser la menace des flammes.",
+   "pay": true
+  },
+  {
+   "src": "Libération",
+   "titre": "Qui s’occupera de mon frère si je meurs avant lui ?",
+   "url": "https://www.liberation.fr/idees-et-debats/opinions/qui-soccupera-de-mon-frere-si-je-meurs-avant-lui-20261213_LJWRJSI36RDIFFCQTOSMYJWIJQ/",
+   "date": "2026-12-13T08:00:00+00:00",
+   "resume": "Une mission sur le vieillissement des personnes handicapées et leurs aidants soulève une question qui me hante depuis longtemps.",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "Beaucoup de questions en Serbie après l'explosion d'une usine de munitions près de Belgrade hier",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-9h/beaucoup-de-questions-en-serbie-apres-l-explosion-samedi-dans-une-usine-de-munitions-pres-de-belgrade-3206990",
+   "date": "2026-12-13T08:00:00+00:00",
+   "resume": "Un deuil national de 3 jours a été décrété en Serbie après la violente explosion dans une usine de munitions samedi matin. Les questions se multiplient alors que le bilan est d'au moins 11 morts et de près de 1 800 blessés.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo",
+   "titre": "\"Ça peut devenir un bulldozer\" : à Lyon, David Lisnard veut confirmer son envolée à droite",
+   "url": "https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html#xtor=RSS-3-%5Bpolitique%5D",
+   "date": "2026-12-13T07:58:01+01:00",
+   "resume": "Après son passage à \"L'heure de vérité\", deuxième \"crash test\" de la semaine dimanche pour le candidat de la droite libérale David Lisnard. Plus de 10 000 personnes sont attendues à son premier grand meeting, dimanche à Lyon.",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "\"Turandot\"de Puccini à l’Opera Bastille",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/classic-co/classic-n-co-du-dimanche-13-decembre-2026-4662770",
+   "date": "2026-12-13T07:53:20+00:00",
+   "resume": "Ce matin, Anna Sigalevitch met à l’honneur \"Turandot\" de Puccini qui se joue à l'Opéra Bastille jusqu’au 27 décembre, sous la direction Eun Sun Kim.",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "Faut-il vraiment se détendre ?",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-question-philo/la-question-philo-du-dimanche-13-decembre-2026-1911038",
+   "date": "2026-12-13T07:48:20+00:00",
+   "resume": "Le dimanche, le philosophe et romancier Charles Pépin, répond à une question philosophique que vous lui posez.",
+   "pay": false
+  },
+  {
+   "src": "Made in Perpignan",
+   "titre": "Revue de presse du 13 décembre 2026 : Ils ont parlé de Perpignan et des Pyrénées-Orientales",
+   "url": "https://madeinperpignan.com/revue-de-presse-13-decembre-2026-perpignan-pyrenees-orientales/",
+   "date": "2026-12-13T07:45:00+00:00",
+   "resume": "Revue de presse du 13 décembre 2026 : Ils ont parlé de Perpignan et des Pyrénées-Orientales par Arnaud Le Vu Sur MADE IN PERPIGNAN - Site information et actualité - Politique Économie Société Culture Pyrénées Orientales Entre la crèche géante de la place de la République et une chanson d’Aldebert retirée d’une fête d’école à Rivesaltes, Noël fait débat dans les Pyrénées-Orientales, jusque dans la presse nationale. Également dans la revue de presse de ce dimanche 13 décembre : deux agressions rac",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "La Serbie entame un deuil national de trois jours après l’explosion meurtrière d’une usine ; la piste d’un sabotage n’est pas exclue",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/la-serbie-entame-un-deuil-national-de-trois-jours-apres-l-explosion-meurtiere-d-une-usine-la-piste-d-un-sabotage-n-est-pas-exclue_6821355_3210.html",
+   "date": "2026-12-13T07:40:30+01:00",
+   "resume": "Onze morts ont été confirmées par les autorités, dont celles d’un pompier et d’une gendarme. La déflagration a fait près de 1 800 blessés, dont environ 180 ont été hospitalisés, selon le ministre de l’intérieur par intérim, Ivica Dacic.",
+   "pay": true
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "La dynamique sondagière de David Lisnard, la campagne présidentielle en outre-mer, le budget 2027... Le \"8h30 franceinfo\" d'Othman Nasrou",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/8h30-franceinfo/8h30-franceinfo-du-dimanche-13-decembre-2026-4146811",
+   "date": "2026-12-13T07:34:00+00:00",
+   "resume": "Le secrétaire général des Républicains, soutien de Bruno Retailleau, était l'invité de franceinfo dimanche. Il répondait aux questions de Camille Girerd et Benjamin Recouvreur.",
+   "pay": false
+  },
+  {
+   "src": "L'Humanité",
+   "titre": "« Lucie Aubrac par Lucie » de Pascal Convert : le souffle d’espérance d’une résistante dressée face à l’injustice",
+   "url": "https://www.humanite.fr/en-debat/lucie-aubrac/lucie-aubrac-par-lucie-de-pascal-convert-le-souffle-desperance-dune-resistante-dressee-face-a-linjustice",
+   "date": "2026-12-13T07:32:00+00:00",
+   "resume": "Dans son nouvel ouvrage, le plasticien et écrivain français dresse le portrait de Lucie Aubrac, de sa naissance à sa mort, sous la forme d’une quasi-autobiographie, en se basant sur les lettres, notes et autres déclarations de la femme d’action.",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "Hérode, celui qui a peur",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/solae-le-rendez-vous-protestant/herode-celui-qui-a-peur-6512447",
+   "date": "2026-12-13T07:30:00+00:00",
+   "resume": "Avent 3",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Leader de mai 68 à Rouen, ancienne figure de l'aile gauche du PS, Gérard Filoche est décédé",
+   "url": "https://www.ici.fr/normandie/seine-maritime-76/rouen/leader-de-mai-68-a-rouen-ancienne-figure-de-l-aile-gauche-du-ps-gerard-filoche-est-decede-1021450?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T07:24:37+01:00",
+   "resume": "Il était l'un des leaders de la contestation étudiante de mai 68 à Rouen et une ancienne figure de l'aile gauche du Parti socialiste : Gérard Filoche est décédé ce samedi 12 décembre à 80 ans.",
+   "pay": false
+  },
+  {
+   "src": "L'Humanité",
+   "titre": "Du management toxique au scandale international : Jensen Huang, petit nouveau parmi les « tech bros »",
+   "url": "https://www.humanite.fr/monde/donald-trump/du-management-toxique-au-scandale-international-jensen-huang-petit-nouveau-parmi-les-tech-bros",
+   "date": "2026-12-13T07:21:59+00:00",
+   "resume": "Les révélations des coucheries du PDG de Nvidia n’ont fait que renforcer son crédit auprès de Trump et des autres patrons de la tech. Tous ont volé à son secours, malgré ses méthodes de management pour le moins questionnables.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Crise des lycéens : le ministre de l'Éducation nationale justifie ses mesures et appelle au retour en cours",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-8h20-du-week-end/le-grand-entretien-du-dimanche-13-decembre-2026-8636090",
+   "date": "2026-12-13T07:21:40+00:00",
+   "resume": "Le ministre de l'Éducation nationale a présenté en début de semaine une nouvelle série de mesures, pour répondre après trois mois de mobilisation à la colère des lycéens et des étudiants.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Biathlon : après décision du jury, Éric Perrot rétrogradé à la 4e place de la poursuite au Grand-Bornand",
+   "url": "https://www.ici.fr/auvergne-rhone-alpes/haute-savoie-74/le-grand-bornand/biathlon-apres-une-contestation-du-jury-eric-perrot-retrograde-a-la-4e-place-de-la-poursuite-au-grand-bornand-4168497?at_medium=lien_RSS&at_locale=56",
    "date": "2026-12-13T07:18:15+01:00",
-   "resume": "Après décision du jury, le Français Éric Perrot a perdu sa 3ᵉ place sur l'épreuve de poursuite lors de cette étape de la Coupe du monde de biathlon au Grand-Bornand (Haute-Savoie), ce samedi 12 décembre. Le jury a décidé de le rétrograder à la 4ᵉ place.",
+   "resume": "Après décision du jury, le Français Éric Perrot a perdu sa 3e place sur l'épreuve de poursuite lors de cette étape de la Coupe du monde de biathlon au Grand-Bornand (Haute-Savoie), ce samedi 12 décembre. Le jury a décidé de le rétrograder à la 4e place.",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "L’Australie, victime d’une vague de cyberattaques exceptionnelle",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/geopolitique/geopolitique-du-dimanche-13-decembre-2026-7028847",
+   "date": "2026-12-13T07:16:10+00:00",
+   "resume": "Comme chaque dimanche, le journaliste Nicolas Poincaré porte un regard avisé sur la géopolitique. Aujourd'hui cap sur l'Australie, victime de cyberattaques d'une ampleur peu commune.",
+   "pay": false
+  },
+  {
+   "src": "Libération",
+   "titre": "Mort à 79 ans de Jean-Christophe Mitterrand, le fils aîné de l’ancien président de la République",
+   "url": "https://www.liberation.fr/politique/mort-a-79-ans-de-jean-christophe-mitterrand-le-fils-aine-de-lancien-president-de-la-republique-20261213_CFTKK7DBKJFPZHJWFAN4L6ZGVA/",
+   "date": "2026-12-13T07:12:44+00:00",
+   "resume": "Le conseiller aux affaires africaines de François Mitterrand, connu sous le célèbre sobriquet «papamadit» dont l’avait affublé «le Canard enchaîné», est mort samedi 12 décembre à Paris, des suites «d’une infection fulgurante», a annoncé sa famille.",
+   "pay": true
+  },
+  {
+   "src": "Libération",
+   "titre": "Dans l’Ain, le Planning familial renaît pour «contribuer à ce que personne ne soit oublié»",
+   "url": "https://www.liberation.fr/societe/droits-des-femmes/dans-lain-le-planning-familial-renait-pour-contribuer-a-ce-que-personne-ne-soit-oublie-20261213_4Q5NMTQIBRHEFDJL3OMQ6RSR3U/",
+   "date": "2026-12-13T07:12:06+00:00",
+   "resume": "Plus de quarante ans après la disparition de l’association féministe dans ce département rural et industriel, un collectif de militantes porte un projet de remise sur pied afin de compléter l’offre des institutions existantes.",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "Portrait de Saint Charbel, avec Bernard Heyberger",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/chretiens-d-orient/portrait-de-saint-charbel-avec-bernard-heyberger-2058683",
+   "date": "2026-12-13T07:07:00+00:00",
+   "resume": "Comment un moine ermite du XIXe siècle est-il devenu une figure majeure de la spiritualité maronite et libanaise ? L'historien Bernard Heyberger retrace la trajectoire de Saint Charbel (1828-1898), prêtre et moine ermite libanais de l'Église maronite.",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "A Paris, ils apprennent le yiddish pour renouer avec leur histoire familiale : « C’était une manière de reprendre le flambeau de la transmission culturelle »",
+   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/13/a-paris-ils-apprennent-le-yiddish-pour-renouer-avec-leur-histoire-familiale-c-etait-une-maniere-de-reprendre-le-flambeau-de-la-transmission-culturelle_6821353_4500055.html",
+   "date": "2026-12-13T07:00:04+01:00",
+   "resume": "L’extermination par millions de ses locuteurs pendant la Shoah aurait pu la faire disparaître. La langue des juifs ashkénazes a néanmoins survécu. Aujourd’hui, elle connaît même un regain de vitalité, notamment grâce au succès des cours de la Maison de la culture yiddish, à Paris, où de nombreux descendants renouent avec leur héritage familial.",
+   "pay": true
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Rencontre-discussion autour de la prison et de l'incarcération, suivie de la 9e Assemblée Anti-Carcérale Paname & Environs",
+   "url": "https://paris-luttes.info/rencontre-discussion-autour-de-la-21549",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Le dimanche 20 décembre 2026, l'Assemblée Anticarcérale Paname & Environs organise une discussion sur la prison et l'incarcération, pour en partager son expérience et pouvoir aborder le sujet collectivement. La discussion est à destination principale des personnes qui sont encore ou ont été enferémes et aux proches de personnes enfermées, mais ouvertes à toustes et précédée d'un repas partagé. Plus tard dans la journée, la 9 e Assemblée Anticarcérale Paname & Environs aura lieu au même endroit.",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Et nous prendrons aussi le rectorat...",
+   "url": "https://paris-luttes.info/et-nous-prendrons-aussi-le-21547",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Appel à action collective ou individuelle contre le rectorat et la répression.",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Projection / discussion : Pour un monde sans travail",
+   "url": "https://paris-luttes.info/projection-discussion-pour-un-21546",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Projection du film « La coupe à 10 francs » suivie d'une discussion, à Publico le 20/12/2026 à 16h, à l'invitation du Groupe libertaire d'Ivry.",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Ils ont bon dos, les animaux / une émission de Minuit Décousu",
+   "url": "https://paris-luttes.info/ils-ont-bon-dos-les-animaux-une-21543",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "1h d'émission sur la place des animaux non-humains dans notre société et la question de l'antispécisme.",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Concert de soutien aux street medics le 19/12",
+   "url": "https://paris-luttes.info/concert-de-soutien-aux-street-21542",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Concert punk le 19 décembre au cirque électrique (Paris 20 e ) en soutien aux street medics.",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Soirée de soutien à Toutes et Tous Migrants et à Refuges solidaires",
+   "url": "https://paris-luttes.info/soiree-de-soutien-a-toutes-et-tous-21541",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Soirée de soutien à deux collectifs qui oeuvrent pour l'accueil digne et inconditionnel des exilé.e.s empruntant les cols du briançonnais dans leur route migratoire. A Voix Machine ( RER E Val de Fontenay) le 18/12",
+   "pay": false
+  },
+  {
+   "src": "Paris-luttes.info",
+   "titre": "Cybernétique et techniques de gouvernement / Mayday / podcast",
+   "url": "https://paris-luttes.info/cybernetique-et-techniques-de-21539",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "Une heure d'émission pour revenir avec Ivan Bouchardeau sur les débuts et les développements de la cybernétique, l'une des disciplines au cœur de la numérisation de nos existences.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "Le journal de 8h00 du dimanche 13 décembre 2026",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-8h00/le-journal-de-8h00-du-dimanche-13-decembre-2026-9857399",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "",
+   "pay": true
+  },
+  {
+   "src": "France Culture",
+   "titre": "JOURNAL DE 8H du dimanche 13 décembre 2026",
+   "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-dimanche-13-decembre-2026-8485465",
+   "date": "2026-12-13T07:00:00+00:00",
+   "resume": "",
+   "pay": true
+  },
+  {
+   "src": "Le Canard enchaîné",
+   "titre": "Présidentielle 2027 Marine Tondelier, du vert et du revers",
+   "url": "https://www.lecanardenchaine.fr/politique/55571-marine-tondelier-du-vert-et-du-revers",
+   "date": "2026-12-13T06:59:00+01:00",
+   "resume": "[PORTRAIT] La secrétaire nationale des Ecologistes a montré que sa veste était réversible en se retirant de la course à l'Elysée et en prêtant allégeance à Jean-Luc Mélenchon afin de conserver quelques sièges aux législatives, à commencer par le sien. Un…",
+   "pay": true
+  },
+  {
+   "src": "Le Bondy Blog",
+   "titre": "« À bas l’empire Bolloré » : à Paris, des milliers de manifestants réclament la fermeture de CNews",
+   "url": "https://www.bondyblog.fr/reportages/a-bas-lempire-bollore-a-paris-des-milliers-de-manifestants-reclament-la-fermeture-de-cnews/",
+   "date": "2026-12-13T06:54:45+00:00",
+   "resume": "À l’appel de la coalition Désarmer Bolloré, plusieurs milliers de personnes ont manifesté à Paris, samedi 12 décembre, pour réclamer le retrait de la fréquence TNT de CNews. Le cortège, qui devait rejoindre les locaux de la chaîne, a été bloqué par les forces de l’ordre. Dans les rangs des manifestants, nombreux sont ceux qui dénoncent le rôle des médias de Vincent Bolloré dans la banalisation des discours racistes. The post « À bas l’empire Bolloré » : à Paris, des milliers de manifestants récl",
+   "pay": false
+  },
+  {
+   "src": "Made in Perpignan",
+   "titre": "De la musique de film aux enquêtes américaines : l’étonnant parcours de la catalane Klem Loden",
+   "url": "https://madeinperpignan.com/musique-films-enquetes-americaines-catalane-klem-loden/",
+   "date": "2026-12-13T06:50:00+00:00",
+   "resume": "De la musique de film aux enquêtes américaines : l’étonnant parcours de la catalane Klem Loden par Philippe Becker Sur MADE IN PERPIGNAN - Site information et actualité - Politique Économie Société Culture Pyrénées Orientales KLEM LODEN PORTRAIT \" data-large-file=\"https://i0.wp.com/madeinperpignan.com/wp-content/uploads/2026/11/KLEM-LODEN-PORTRAIT-02-2026-11-20.jpg?fit=1024%2C682&ssl=1\" /> Elle est devenue son propre personnage. Jeune femme à la personnalité atypique, Klem Loden évolue dans le m",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "\"Je suis de retour pour écrire une nouvelle histoire\", affirme la boxeuse Imane Khelif",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-we-du-dimanche-13-decembre-2026-8476829",
+   "date": "2026-12-13T06:47:25+00:00",
+   "resume": "La boxeuse algérienne Imane Khelif va disputer son premier combat professionnel, mardi 15 décembre à la Maison de la Mutualité a Paris. Elle sera opposée à la Française Elsa Hemat.",
+   "pay": true
+  },
+  {
+   "src": "France Inter",
+   "titre": "Côté budget, la France est devenue une gérontocratie",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/l-edito-eco-vsd/l-economie-vue-par-leila-abboud-du-dimanche-13-decembre-2026-4990372",
+   "date": "2026-12-13T06:44:55+00:00",
+   "resume": "L'économie le dimanche, c'est avec Leila Abboud, chef du bureau du Financial Times. Aujourd'hui il est question de compromis budgétaire.",
+   "pay": false
+  },
+  {
+   "src": "France Inter",
+   "titre": "L'idée de la proportionnelle revient à l’horizon !",
+   "url": "https://www.radiofrance.fr/franceinter/podcasts/l-edito-politique-vsd/la-politique-vue-par-charles-sapin-du-dimanche-13-decembre-2026-6348007",
+   "date": "2026-12-13T06:42:00+00:00",
+   "resume": "Le dimanche, il scrute pour nous l'actualité politique. Hadrien Brachet, du magazine Le Point... Et ce matin, il est question d’un serpent de mer qui refait surface !",
+   "pay": false
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "Romano Floriani Mussolini tente de se faire un prénom à la Lazio entre supporters fascistes et ambitions sportives",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/romano-floriani-mussolini-tente-de-se-faire-un-prenom-a-la-lazio-entre-supporters-fascistes-et-ambitions-sportives-7171723",
+   "date": "2026-12-13T06:05:00+00:00",
+   "resume": "Arrière-petit-fils du dictateur italien Benito Mussolini, le jeune footballeur Romano Floriani Mussolini joue en tant qu'arrière-droit à la Lazio de Rome dont certains supporters ravis affichent des sympathies fascistes.",
+   "pay": false
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Ara Norenzayan, professeur de psychologie : « La création de dieux omniscients a permis l’émergence de sociétés à grande échelle »",
+   "url": "https://www.lemonde.fr/le-monde-des-religions/article/2026/12/13/ara-norenzayan-professeur-de-psychologie-la-creation-de-dieux-omniscients-a-permis-l-emergence-de-societes-a-grande-echelle_6821349_6038514.html",
+   "date": "2026-12-13T06:00:36+01:00",
+   "resume": "La naissance des religions, à la fin de la préhistoire, a favorisé une régulation des comportements propice à la création de grands collectifs humains, affirme le psychologue social, dans un entretien au « Monde ».",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Mercedes Erra, publicitaire : « Une fois passé la frontière franco-espagnole, je n’ai plus été la même »",
+   "url": "https://www.lemonde.fr/societe/article/2026/12/13/mercedes-erra-publicitaire-une-fois-passe-la-frontiere-franco-espagnole-je-n-ai-plus-ete-la-meme_6821348_3224.html",
+   "date": "2026-12-13T06:00:33+01:00",
+   "resume": "« Je ne serais pas arrivée là si… » Chaque semaine, « Le Monde » interroge une personnalité sur un moment décisif de son existence. La publicitaire évoque l’exil qui a conduit sa famille de l’Espagne vers la France.",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Dans l’intimité de Claude Monet en cinq photos",
+   "url": "https://www.lemonde.fr/culture/article/2026/12/13/dans-l-intimite-de-claude-monet-en-cinq-photos_6821346_3246.html",
+   "date": "2026-12-13T06:00:25+01:00",
+   "resume": "Le musée de l’Orangerie, à Paris, met à l’honneur le célèbre peintre impressionniste, à l’occasion du centenaire de sa mort. L’historien Philippe Piguet livre à La Matinale du Monde sa sélection de clichés issus des archives familiales.",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "En Ukraine, la défense antiaérienne peine à s’adapter au cycle très court des innovations russes",
+   "url": "https://www.lemonde.fr/international/article/2026/12/13/en-ukraine-la-defense-antiaerienne-peine-a-s-adapter-au-cycle-tres-court-des-innovations-russes_6821347_3210.html",
+   "date": "2026-12-13T06:00:16+01:00",
+   "resume": "Pluie de missiles balistiques et de drones à réaction, intégration de l’IA : dans la course d’ajustement entre le glaive et le bouclier, les Russes font preuve dans les airs d’une agilité bien supérieure à ce qui est observé dans la guerre terrestre.",
+   "pay": true
+  },
+  {
+   "src": "Le Monde",
+   "titre": "Comment l’eau augmentée est devenue le carburant préféré des sportifs et des sous-hydratés",
+   "url": "https://www.lemonde.fr/m-perso/article/2026/12/13/comment-l-eau-augmentee-est-devenue-le-carburant-prefere-des-sportifs-et-des-sous-hydrates_6821344_4497916.html",
+   "date": "2026-12-13T06:00:10+01:00",
+   "resume": "Aromatisée, enrichie en électrolytes, en vitamines ou en antioxydants, l’eau se réinvente avec les boissons dites « fonctionnelles ». Un nouveau marché qui surfe sur notre obsession collective pour le bien-être et la performance.",
+   "pay": true
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Vente de terrains, logements transformés en location longue durée : l'Île d'Yeu face à la baisse de sa population",
+   "url": "https://www.ici.fr/pays-de-la-loire/vendee-85/l-ile-d-yeu/vente-de-terrains-logements-transformes-en-location-longue-duree-l-ile-d-yeu-face-a-la-baisse-de-sa-population-6461190?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T06:00:03+01:00",
+   "resume": "Face à une crise du logement et à une population qui ne parvient plus à se loger, l'Île d'Yeu accélère. La commune va mettre en location en 2027 une dizaine d'appartements pour des habitants à l'année et s'apprête à céder une vingtaine de parcelles. \"Un choix pleinement assumé\", avance le maire.",
+   "pay": false
+  },
+  {
+   "src": "Vert",
+   "titre": "Biologique, en biodynamie, nature ou sans alcool : quel vin et pétillant choisir pour les fêtes ?",
+   "url": "https://vert.eco/label-vert/biologique-en-biodynamie-nature-ou-sans-alcool-quel-vin-et-petillant-choisir-pour-les-fetes/",
+   "date": "2026-12-13T06:00:00+00:00",
+   "resume": "La vigne est l'une des cultures qui consomment le plus de pesticides en France, au détriment des sols, de la biodiversité et de la santé. Pour choisir la boisson la plus vertueuse, Vert vous aide à vous y retrouver parmi les différents labels et appellations.",
+   "pay": false
+  },
+  {
+   "src": "L’Éveil de la Haute-Loire",
+   "titre": "“Je ne me sentais pas bourgeois, je trouvais ça con”, à Limoges, aux origines punk de l’ultra libéral David Lisnard",
+   "url": "https://www.leveil.fr/limoges-87000/actualites/je-ne-me-sentais-pas-bourgeois-je-trouvais-ca-con-a-limoges-aux-origines-punk-de-lultra-liberal-david-lisnard_15107771/",
+   "date": "2026-12-13T06:00:00+00:00",
+   "resume": "“Je ne me sentais pas bourgeois, je trouvais ça con”, à Limoges, aux origines punk de l’ultra libéral David Lisnard L’Éveil de la Haute-Loire",
+   "mot": "primaire de la droite Attal Retailleau Lisnard",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdXZ2M0ZBUUxUU01oaVlaZ3hDS2gxaUdwUGxNZlBya1RPRUgwOXY5clY2YWZFNXczVVl2bkFSZEFsY1ZyUG5qMkd1R0U1UWFreEl2VVl2bTRsb3ZRbU1aZ3IteGJtZ1ZHdmpHWktIRzY4VzhDVHJPSEZzbG5ZRWtXdFdUMjVFZEJzaTBtdGZiT2VCNUdKS09TZlNYWkxndUlSaFJlcVpvR1ZacDA4ZC0xamdJM2ZFd1VMeWpPU3JfVEJEUVZqSmtoN1FqcU9XN2pZTDdaS1dXQUE2Qkt4NnROX2lsWEJIZ01CdHIyTDVJbzRvWi1aNFdlZWJR?oc=5",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "VIDÉO - À Saint-Herblain, les Pères Noël à motos organisent une collecte de jouets pour le Secours populaire",
+   "url": "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/saint-herblain/video-a-saint-herblain-les-peres-noel-a-motos-organisent-une-collecte-de-jouets-pour-le-secours-populaire-8035133?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T05:45:00+01:00",
+   "resume": "Samedi 12 décembre, une bande de Pères Noël à motos a organisé une collecte de jouets devant les magasins Auchan et JouéClub de la route de Vannes, à Saint-Herblain, pour le Secours populaire. Les jouets seront ensuite distribués à des enfants défavorisés pour Noël.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "\"Olympico\" OM-OL : un classique de Ligue 1 avec de vrais enjeux cette saison",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/olympico-om-ol-un-classique-de-ligue-1-avec-de-vrais-enjeux-cette-saison-8308195",
+   "date": "2026-12-13T05:40:00+00:00",
+   "resume": "L'entraîneur marseillais Bruno Genesio retrouve Lyon lors du traditionnel duel des Olympiques. Une affiche de fin d'année très attendue en Ligue 1. Le vainqueur de cette rencontre passera les fêtes sur le podium du championnat.",
+   "pay": false
+  },
+  {
+   "src": "franceinfo (Radio France)",
+   "titre": "Le Grand-Bornand, une étape du biathlon mondial aux allures de festival : \"une ambiance pareille, ça prend aux tripes\"",
+   "url": "https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/le-grand-bornand-une-etape-du-biathlon-mondial-aux-allures-de-festival-une-ambiance-pareille-ca-prend-aux-tripes-4107624",
+   "date": "2026-12-13T05:35:00+00:00",
+   "resume": "Le Grand Bornand vit son dernier jour de Coupe du Monde de biathlon. Cars de fans, tribunes pleines, fêtes, public surchauffé... l'étape française est unique dans le tour international. Immersion dans une ambiance qui ravit le public comme les athlètes et suiveurs.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Découvrez qui est Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027",
+   "url": "https://www.ici.fr/hauts-de-france/nord-59/hem/decouvrez-qui-est-shana-mendes-miss-nord-pas-de-calais-elue-miss-france-2027-6389624?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-13T04:19:08+01:00",
+   "resume": "À 19 ans, Shana Mendes, Miss Nord-Pas-de-Calais, est Miss France 2027 ce samedi soir. La jeune femme est originaire de la métropole lilloise. Elle est la cinquième Miss du Nord-Pas-de-Calais à être couronnée lors des 12 dernières éditions du concours.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "VIDÉO - \"C'était le bonheur avec elles\", dernier au revoir aux jumelles pandas du zoo de Beauval",
+   "url": "https://www.ici.fr/centre-val-de-loire/loir-et-cher-41/saint-aignan/video-c-etait-le-bonheur-avec-elles-dernier-au-revoir-aux-jumelles-pandas-du-zoo-de-beauval-4782197?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-12T21:42:52+01:00",
+   "resume": "Dernier au revoir aux deux pandas géants jumelles Yuandudu et Huanlili du ZooParc de Beauval, dans le Loir-et-Cher, ce samedi. Les deux femelles partent pour le centre d'élevage de Chengdu en Chine le jeudi 17 décembre. Deux nouveaux pandas géants arriveront au parc en janvier.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Mort de Valentin : un rassemblement prévu mais non déclaré est interdit par la préfecture du Gard",
+   "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-un-rassemblement-prevu-mais-non-declare-est-interdit-par-la-prefecture-du-gard-8859317?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-12T20:55:17+01:00",
+   "resume": "Un message sur les réseaux sociaux appelait à un nouvel hommage à Valentin, à Nîmes (Gard), ce dimanche 13 décembre. Un rassemblement non déclaré. La préfecture du Gard précise qu'il est, de fait, interdit. Valentin a été tué à Nîmes, le week-end des 5 et 6 décembre, de deux coups de couteau.",
+   "pay": false
+  },
+  {
+   "src": "ici (ex-France Bleu)",
+   "titre": "Drôme : l'Ordre des médecins porte plainte contre le Dr Pieniek après les accusations d'agressions sexuelles",
+   "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/drome-l-ordre-des-medecins-porte-plainte-contre-le-dr-pienek-apres-les-accusations-d-agressions-sexuelles-6972777?at_medium=lien_RSS&at_locale=56",
+   "date": "2026-12-12T20:20:55+01:00",
+   "resume": "Réuni en conseil plénier ce jeudi 10 décembre, l'Ordre des médecins de la Drôme a décidé de porter plainte contre le Dr Pieniek, accusé d'agressions sexuelles sur mineurs. Une plainte déposée auprès de la Chambre disciplinaire de première instance (CDPI), à Lyon.",
+   "pay": false
+  },
+  {
+   "src": "BFM",
+   "titre": "\"Montrer que la colère ne va pas s'éteindre\": appels à une nouvelle journée de manifestations le 19 décembre, premier jour des vacances de Noël",
+   "url": "https://www.bfmtv.com/societe/manifestations/montrer-que-la-colere-ne-va-pas-s-eteindre-appels-a-une-nouvelle-journee-de-manifestations-le-19-decembre-premier-jour-des-vacances-de-noel_AD-202612120164.html",
+   "date": "2026-12-12T09:26:37+00:00",
+   "resume": "\"Montrer que la colère ne va pas s'éteindre\": appels à une nouvelle journée de manifestations le 19 décembre, premier jour des vacances de Noël BFM",
+   "mot": "manifestation 1er décembre syndicats",
+   "ht": true,
+   "url_gnews": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOSGxNQUtUaEZxUmEySXVFVzVzdzdHcnpqaVBCWVoxSjlOZFloaXI5cnRoSU5VMTgzM2ZPUDFfaXAwdmJGTFN3MWl4TDNUWlV0TEROc1dRZ3Q1TWpmOGNrSFA3bkZJYWJ1YV94ZWRfX3RZMnhVNVpRSHFYYUxuci1GSFVJWHhuaFRDN013R0VNaWhGRUZrTm1rRXpOMmNCV0RLSmdyY21fQUN1MmlDckN6MVpXUGdnWEJLaTQyWVc4clVmVzZibHJERF9NOGdiS1VoN1Q5eTZsVHVFYmIyQUdlN1dXdHg0WVpjU1dES1hrcDJEMUlEczZMTlRLMnRleUxhNk1QdnFkblpmNEpwdlM1QXFFeGtUaXpxOHpzWlc1SmFpbDJSaEt2TGhNSk9jdw?oc=5",
+   "pay": false
+  },
+  {
+   "src": "AFP",
+   "titre": "Gunman with swastika kills one at US mosque before being shot",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80VkdhQTJTVHBfeGtfUm1rQVR3SWVDcTBySjhrdVpabVhhMlZHaWJCdDlwOUYzekRJSGlrV1hhZ0s3TlVnR1lNLWNqSQ?oc=5",
+   "date": "2026-12-12T03:28:40+00:00",
+   "resume": "Gunman with swastika kills one at US mosque before being shot AFP.com",
+   "pay": false
+  },
+  {
+   "src": "AFP",
+   "titre": "White House defends Trump hosting G20 at his golf club",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TTEhaVEhXNHVlOGZnRGhIV0c5Uk1DbDRjX2cyLS1kQzZBeG4zNjdQN3JRYjZINDJYTkVJMTM1SnBmMXhnNUkxR1FZZw?oc=5",
+   "date": "2026-12-12T01:09:56+00:00",
+   "resume": "White House defends Trump hosting G20 at his golf club AFP.com",
+   "pay": false
+  },
+  {
+   "src": "cqfd-journal.org",
+   "titre": "Préjudice d’anxiété : attaquer avant de tomber",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5peFBCd3dEUVMwR1RLN3ZFZlpEOFBHc1RmRkFoeHFjUkItTW5LX1pEWEJEMDVJdWhaSTNHWDJzSl9YeEtVYkdXa1hTcFlUOVZHTUlzWnAtWFZaSmU3bGJuQ0s4cmlEdHA0NWlN?oc=5",
+   "date": "2026-12-12T00:30:29+00:00",
+   "resume": "Préjudice d’anxiété : attaquer avant de tomber cqfd-journal.org",
+   "mot": "MICAS mesure individuelle de contrôle administratif",
+   "ht": true,
+   "pay": false
+  },
+  {
+   "src": "AFP",
+   "titre": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CcUtVclNNSFFIV2ZMd0p5c19XQVdtTzZYVFJUYkM5d0VVcnRfZS1YSERTdlZ0WFhlYnZlenJzN240Y0R3bWpUelpzaw?oc=5",
+   "date": "2026-12-11T16:18:01+00:00",
+   "resume": "Russia hits Ukraine buses, killing 25, as car bomb in Kyiv kills army figures AFP.com",
+   "pay": false
+  },
+  {
+   "src": "TF1 Info",
+   "titre": "Colère sociale : que sait-on des nombreux appels à manifester le 19 décembre, premier jour des vacances de Noël",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlg3Y1pISlVvdXk3SUVkNkIzNG1ucEI3OE1UYUxsOXF2M3Q3LXJDZ19QeHFqN1dzeHJyU05xMy0xNVdNbkhWZVFTeF9KTEVSRTN2bFhITVRMZjltanVsUllNNGFWb1FhWXR3M0prY041X0RNcHAwbFFnTkJfRV9pY2c4bjY4VDY4QmtuSy1EWFhJQTR2QW9JY0pJdVIxT2g0cGxnZ3FSc1c4UUFON0Fwb0FicjIzTUk2c253QVkwV1c3ZTh3UHhzVTI5bDJnM0V3N041ZHg1c1RPN3V1QXBNWWZVVXE2RWt3ZnRUTmZWVEo?oc=5",
+   "date": "2026-12-11T15:51:25+00:00",
+   "resume": "Colère sociale : que sait-on des nombreux appels à manifester le 19 décembre, premier jour des vacances de Noël TF1 Info",
+   "mot": "manifestation 1er décembre syndicats",
+   "ht": true,
+   "pay": false
+  },
+  {
+   "src": "UNSA",
+   "titre": "Intelligence artificielle (I.A.) : actualité des lunettes connectées au travail…",
+   "url": "https://www.unsa.org/intelligence-artificielle-i-a-actualite-des-lunettes-connectees-au-travail/",
+   "date": "2026-12-11T09:58:19+00:00",
+   "resume": "Intelligence artificielle (I.A.) : actualité des lunettes connectées au travail… UNSA",
+   "url_gnews": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEZ5endDREdYdlZRS3pVNUJRdGNWWXMydlEzcWpqOGxYdEl0RmpwYkQzUzVqMDJzSWs1MnhqNkJpVzEzek1EbEt6Q3F3SUNublRwSGlJbF80Zks4RGxFMkVEelF6U0RTVlNJaVV1QXRkNG5FaDh2bHhONTc4LW5RLVVvSXQ5SVVkenFMcXZkOGJIVE11NEFTUDJCNWM?oc=5",
+   "pay": false
+  },
+  {
+   "src": "RSF",
+   "titre": "Ouganda : un journaliste de Nation Media Group détenu depuis un mois sur la base d’un article du Code pénal déclaré inconstitutionnel",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNenZ1TjNtQUpuSDdkandCVWFCU1hSeVd4RUlKaTNUV3VtY0FDMHo0LXBjYnJndmRqN09qR1dXWlRYQnJtZmpxMkEzNENLeWdVNF80NXZKdXoyN1ppSFBQZzhBUkxSaGY5M3lVLTUxUmFSVVZMMXV0U3VyNndHZmFWaU5IeEEyX2k4amlibkxvU0llNmdkX2d2MTN1c3loU2hHT1lZZGtTNjZxTVdCdFdlRWdJaVRkeGZtYnNWZl9qM0k?oc=5",
+   "date": "2026-12-10T23:00:00+00:00",
+   "resume": "Ouganda : un journaliste de Nation Media Group détenu depuis un mois sur la base d’un article du Code pénal déclaré inconstitutionnel RSF",
+   "pay": false
+  },
+  {
+   "src": "Politis",
+   "titre": "Lumière sur les travailleuses de l'ombre",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lb0huZmxxTTJDekNmcXNXSTA0SUVGdFNKUk1wU2gzaHdkMXgyTHRMVk1sVDFSLWFveTVxY2NaaDhrLVI2MGY4QTU1SUpwV1hLRzRZVm4walZrTDFQbG8xZHJMelpOQXdWeGF5d1JtdnFnejE5R25qOF9XWDk?oc=5",
+   "date": "2026-12-10T12:59:59+00:00",
+   "resume": "Lumière sur les travailleuses de l'ombre Politis.fr",
+   "pay": true
+  },
+  {
+   "src": "Force ouvrière",
+   "titre": "Élections dans la Fonction publique",
+   "url": "https://www.force-ouvriere.fr/-elections-dans-la-fonction-publique-",
+   "date": "2026-12-10T08:00:00+00:00",
+   "resume": "Élections dans la Fonction publique Force Ouvrière",
+   "url_gnews": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xb1JlRldWQ3R3U0ROOWpVNEcwVmcycnlCSFlRcGY4Y3dRTWlWTTBnQ28ydnZoZHZ1aXhPVTBnRkhUOEpOcmkyUVQ4cF9hcm9pSEdCcWhzUnFXZGFReW1aUDNab0lublF1YndOS184RjZLZ2VreUE?oc=5",
+   "pay": false
+  },
+  {
+   "src": "Politis",
+   "titre": "Aide médicale de l’État : au Sénat, le racisme fait loi",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkMwQzdhTEphSHFvMVh2Vm9vcF9NN1VJSEZFS0tBMzhyN1hRMEFvTlpEOGtWM1dvOXh3MWx0UFlnckVUWS0xNlptcXRuaEk5QUJPSS1SZmFOckludzRGaHVmWk4tLUQtdE10cWZxbDFmakpXczV6cldveDVGeXI1M1VsRjhfY09Ha1RZdHRZUzhQQVNWRnRF?oc=5",
+   "date": "2026-12-10T04:09:42+00:00",
+   "resume": "Aide médicale de l’État : au Sénat, le racisme fait loi Politis.fr",
+   "pay": true
+  },
+  {
+   "src": "CFDT",
+   "titre": "CONGRÈS AIN 2 SAVOIE : UNE NOUVELLE ÉQUIPE",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zRmw0MGNTMzRjQmU2QzJyZ3JieG9mZ1dLN3o3RjM3MU9PM3hxX2tMSkU0NEV4SGUwUUxsUDktR2NXdVR4OTVoeWtqYmljQ2RhaWFrMmtod1hnamNybWRFTkxfNjdjRmdob3FyZTRR?oc=5",
+   "date": "2026-12-09T11:49:36+00:00",
+   "resume": "CONGRÈS AIN 2 SAVOIE : UNE NOUVELLE ÉQUIPE Fédération Chimie Energie CFDT",
    "pay": false
   },
   {
@@ -40,7 +1018,7 @@
    "titre": "Donald Trump écarte l’hypothèse d’une intervention militaire imminente à Cuba",
    "url": "https://www.lemonde.fr/international/article/2026/12/13/cuba-donald-trump-ecarte-une-intervention-militaire-imminente_6821352_3210.html",
    "date": "2026-12-13T06:43:02+01:00",
-   "resume": "Le président des Etats-Unis prévient toutefois que « quelque chose va se passer » sur l’île, « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les dirigeants cubain et des réflexions sur un possible coup d’Etat.",
+   "resume": "Le président des Etats-Unis prévient toutefois que « quelque chose va se passer » sur l’île « dans un futur pas trop lointain », alors que la presse américaine évoque des offres d’exil pour les dirigeants cubains et des réflexions sur un possible coup d’Etat.",
    "pay": true
   },
   {
@@ -69,19 +1047,19 @@
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "C'est mon boulot du dimanche 13 décembre 2026",
+   "titre": "Les cadres portent un regard ambivalent sur les formations au management",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/c-est-mon-boulot/c-est-mon-boulot-du-dimanche-13-decembre-2026-1555295",
    "date": "2026-12-13T06:22:30+00:00",
-   "resume": "",
-   "pay": true
+   "resume": "Manager une équipe dans une entreprise, c'est plus complexe qu'auparavant. Dans ce contexte, on pourrait penser que les formations au management sont plébiscitées par les encadrants. Pourtant, la réalité est nettement plus nuancée selon une enquête de l'Apec, l'Association pour l'emploi des cadres.",
+   "pay": false
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "C'est ma sante du dimanche 13 décembre 2026",
+   "titre": "Les humains ont un sonar (comme les dauphins)",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/c-est-ma-sante/c-est-ma-sante-du-dimanche-13-decembre-2026-2929270",
    "date": "2026-12-13T06:20:00+00:00",
-   "resume": "",
-   "pay": true
+   "resume": "A l'instar de ces mammifères aquatiques, les êtres humains sont capables de se déplacer grâce à l'écholocalisation.",
+   "pay": false
   },
   {
    "src": "France Inter",
@@ -132,14 +1110,6 @@
    "pay": false
   },
   {
-   "src": "Le Monde",
-   "titre": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou maintenir une candidature autonome ? Le résultat de la consultation des Ecologistes bientôt dévoilé",
-   "url": "https://www.lemonde.fr/politique/live/2026/12/13/en-direct-presidentielle-2027-s-allier-a-jean-luc-melenchon-ou-maintenir-une-candidature-autonome-le-resultat-de-la-consultation-des-ecologistes-devoile_6821351_823448.html",
-   "date": "2026-12-13T06:04:15+01:00",
-   "resume": "Depuis jeudi, Les adhérents écologistes votent sur la stratégie de leur parti pour la présidentielle et pourraient entériner le retrait de Marine Tondelier au profit du candidat « insoumis ». Le résultat de cette consultation doit être dévoilé dans la matinée de dimanche.",
-   "pay": true
-  },
-  {
    "src": "Reporterre",
    "titre": "Intelligence artificielle : tout comprendre à cette bombe écologique",
    "url": "https://reporterre.net/Intelligence-artificielle-tout-comprendre-a-cette-bombe-ecologique",
@@ -181,11 +1151,11 @@
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "Le billet sciences du dimanche 13 décembre 2026",
+   "titre": "Un message \"passe-muraille\"",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-billet-sciences-de-bill-francois/le-billet-sciences-du-dimanche-13-decembre-2026-4452149",
    "date": "2026-12-13T05:55:00+00:00",
-   "resume": "",
-   "pay": true
+   "resume": "Des physiciens de l’université du Queensland viennent de trouver le moyen de coder et d'envoyer un signal, sous forme… de champ de gravité. Et c’est un tout nouveau système de communication qui vient de voir le jour.",
+   "pay": false
   },
   {
    "src": "franceinfo (Radio France)",
@@ -205,35 +1175,27 @@
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "Le choix franceinfo: du dimanche 13 décembre 2026",
+   "titre": "Pour décarboner son réseau de chaleur, la Finlande mise sur les SMR, ces petits réacteurs nucléaires que la France veut également développer",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-choix-de-franceinfo/le-choix-franceinfo-du-dimanche-13-decembre-2026-7286496",
    "date": "2026-12-13T05:46:30+00:00",
-   "resume": "",
-   "pay": true
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Israël : manifestations rivales à Tel-Aviv entre partisans de Gadi Eisenkot ou de Benyamin Nétanyahou",
-   "url": "https://www.lemonde.fr/international/article/2026/12/13/israel-manifestations-rivales-a-tel-aviv-entre-partisans-de-gadi-eisenkot-et-de-benyamin-netanyahou_6821341_3210.html",
-   "date": "2026-12-13T05:45:55+01:00",
-   "resume": "Dans la soirée, les partisans du nouveau premier ministre, Gadi Eisenkot, se sont réunis par milliers sur la place des Otages, tandis que ceux de son prédécesseur se rassemblaient rue Kaplan, à quelques pâtés de maisons de là.",
-   "pay": true
+   "resume": "En parallèle des réacteurs EPR2, la France développe des projets de petits réacteurs modulaires. Plusieurs entreprises françaises espèrent se positionner sur ce marché, qui suscite également l'intérêt de pays européens.",
+   "pay": false
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "L'oeil de Julie du dimanche 13 décembre 2026",
+   "titre": "Les showcases de Marwa Loud font rêver la Gen Z sur TikTok",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/l-oeil-de-julie/l-oeil-de-julie-du-dimanche-13-decembre-2026-2612602",
    "date": "2026-12-13T05:25:00+00:00",
-   "resume": "",
-   "pay": true
+   "resume": "Sur TikTok, en ce moment, on voit réapparaître Marwa Loud, une chanteuse qu'on a beaucoup entendue à la fin des années 2010. Ces vidéos marquent-elles son grand retour ?",
+   "pay": false
   },
   {
    "src": "franceinfo (Radio France)",
-   "titre": "Livre d'actu du dimanche 13 décembre 2026",
+   "titre": "\"Plasticologie\", pour comprendre comment un canard en plastique peut menacer l’humanité",
    "url": "https://www.radiofrance.fr/franceinfo/podcasts/livre-actu/livre-d-actu-du-dimanche-13-decembre-2026-7179127",
    "date": "2026-12-13T05:23:00+00:00",
-   "resume": "",
-   "pay": true
+   "resume": "Cette semaine, un collectif de scientifiques alerte avec humour sur le danger que fait peser sur notre avenir la consommation de plastique.",
+   "pay": false
   },
   {
    "src": "Courrier international",
@@ -268,27 +1230,11 @@
    "pay": true
   },
   {
-   "src": "Le Monde",
-   "titre": "EN DIRECT, guerre en Ukraine : Vladimir Poutine participera au sommet du G20 par visioconférence, selon Donald Trump",
-   "url": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-vladimir-poutine-participera-au-sommet-du-g20-par-visioconference-selon-donald-trump_6821338_3210.html",
-   "date": "2026-12-13T05:00:29+01:00",
-   "resume": "Le président américain a précisé que son homologue ukrainien, Volodymyr Zelensky, ne serait pas invité, car « il n’est pas membre du G20 ». Il a ajouté lui avoir dit au téléphone de « conclu(re) enfin un accord » avec Vladimir Poutine, qui « a plus envie » que lui d’en finir.",
-   "pay": true
-  },
-  {
    "src": "Courrier international",
    "titre": "La doyenne de l’humanité, Ethel Caterham, “dernière survivante de l’époque édouardienne”, est morte à 117 ans",
    "url": "https://www.courrierinternational.com/article/royaume-uni-la-doyenne-de-l-humanite-ethel-caterham-derniere-survivante-de-l-epoque-edouardienne-est-morte-a-117-ans_295155",
    "date": "2026-12-13T05:00:17+01:00",
    "resume": "Née cinq ans avant le début de la Première Guerre mondiale, la Britannique s’est éteinte jeudi dans son sommeil, dans sa maison de retraite du sud-est de l’Angleterre. Le titre de doyenne de l’humanité revient désormais à l’Américaine Naomi Whitehead, âgée de 116 ans.",
-   "pay": true
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Présidentielle 2027 : David Lisnard, le candidat, est-il plus libéral que David Lisnard, le maire de Cannes ?",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/13/presidentielle-2027-david-lisnard-le-candidat-est-il-plus-liberal-que-david-lisnard-le-maire-de-cannes_6821337_4355770.html",
-   "date": "2026-12-13T05:00:09+01:00",
-   "resume": "Figure montante de la course à l’Elysée, le président de Nouvelle Energie promet de libérer l’économie des entraves administratives. Dans la ville dont il est maire depuis 2014, plusieurs de ses décisions ont pourtant restreint ou retardé des initiatives privées.",
    "pay": true
   },
   {
@@ -298,14 +1244,6 @@
    "date": "2026-12-13T05:00:05+01:00",
    "resume": "",
    "pay": true
-  },
-  {
-   "src": "France Inter",
-   "titre": "Le 6/9 accompagne votre matinée",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-6-9/le-6-9-du-dimanche-du-dimanche-13-decembre-2026-6431302",
-   "date": "2026-12-13T05:00:00+00:00",
-   "resume": ".",
-   "pay": false
   },
   {
    "src": "Rue89 Strasbourg",
@@ -400,27 +1338,11 @@
    "pay": false
   },
   {
-   "src": "France Inter",
-   "titre": "La playlist soundsystem de Juliette Lorphelin",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-playlist-sound-system/playlist-sound-system-du-dimanche-13-decembre-2026-1972261",
-   "date": "2026-12-13T01:03:00+00:00",
-   "resume": "La playlist de nouveautés de notre programmatrice musicale, Juliette Lorphelin.",
-   "pay": false
-  },
-  {
    "src": "Le Monde",
    "titre": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
    "url": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
    "date": "2026-12-13T01:00:28+01:00",
-   "resume": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait fini par être rattrapé par plusieurs affaires judiciaires dans les années 2000.",
-   "pay": true
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
-   "url": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
-   "date": "2026-12-13T00:12:42+01:00",
-   "resume": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada.",
+   "resume": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait été rattrapé par plusieurs affaires judiciaires au cours des années 2000.",
    "pay": true
   },
   {
@@ -456,15 +1378,6 @@
    "pay": false
   },
   {
-   "src": "Solidaires",
-   "titre": "Untitled",
-   "url": "https://www.solidaires.org/app/uploads/media/documents/visuel-15.pdf",
-   "date": "2026-12-12T22:39:00+00:00",
-   "resume": "Untitled Solidaires",
-   "url_gnews": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQMjhKSU1FRkh5elhSU0xsM1R4N19qbXI0Z3k5RzhlSXRYRVRxbFdhMWtzVVVqYzdiZFJhQ2k5dlV3SXBHNHp1NEEwN0Q3QVBadXVrTmFTWWNheWQ5WWtteS1fWnhRQ1pFX2tzY2dBSWcwU1VDOUxn?oc=5",
-   "pay": false
-  },
-  {
    "src": "FSU",
    "titre": "Résultats CSA-SD 73",
    "url": "https://fsu73.fsu.fr/17001-2/",
@@ -472,14 +1385,6 @@
    "resume": "Résultats CSA-SD 73 fsu 73",
    "url_gnews": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1tXzN3cG9JTUY1MEc3X2FIa0xmc2lQM3VWVjRxOTdwNHkyeFN5TVA2NEt2WmN3NzB0QjV6ZjZGaTlTN0E?oc=5",
    "pay": false
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Gérard Filoche, ancienne figure de l’aile gauche du Parti socialiste, est mort à l’âge de 80 ans",
-   "url": "https://www.lemonde.fr/disparitions/article/2026/12/12/gerard-filoche-ancienne-figure-de-l-aile-gauche-du-parti-socialiste-est-mort-a-l-age-de-80-ans_6821205_3382.html",
-   "date": "2026-12-12T22:04:43+01:00",
-   "resume": "« C’était un militant, un dirigeant, d’une inépuisable fidélité à l’idéal révolutionnaire du socialisme, à la lutte antifasciste et antiraciste », a réagi Jean-Luc Mélenchon. Gérard Filoche avait été exclu du PS à la fin de 2017 après la publication d’un tweet aux relents antisémites. Il avait été relaxé au tribunal.",
-   "pay": true
   },
   {
    "src": "Rue89 Bordeaux",
@@ -506,14 +1411,6 @@
    "pay": false
   },
   {
-   "src": "Le Monde",
-   "titre": "Le Pérou a perdu près de 60 % de sa surface glacière en 62 ans en raison du réchauffement climatique, selon le ministère de l’environnement",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/12/le-perou-a-perdu-pres-de-60-de-sa-surface-glaciere-en-62-ans-en-raison-du-rechauffement-climatique-selon-le-ministere-de-l-environnement_6821204_3244.html",
-   "date": "2026-12-12T21:29:18+01:00",
-   "resume": "Au cours des quatre dernières années, la surface glaciaire du Pérou a diminué de 70 kilomètres carrés. « De 2020 à 2024, 121 glaciers ont disparu et, depuis 1962, 1 635 glaciers ont été perdus », a souligné la directrice de l’Institut national de recherche sur les glaciers et les écosystèmes de montagne.",
-   "pay": true
-  },
-  {
    "src": "Révolution permanente",
    "titre": "1 000 exclusions définitives : personnels et lycéens, faisons front commun contre la répression !",
    "url": "https://www.revolutionpermanente.fr/1-000-exclusions-definitives-personnels-et-lyceens-faisons-front-commun-contre-la-repression?amp=1",
@@ -521,22 +1418,6 @@
    "resume": "1 000 exclusions définitives : personnels et lycéens, faisons front commun contre la répression ! Revolution Permanente",
    "url_gnews": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTjU0MGM1czE3QWZabFpRTzQ5RjFQYXdxZzR4Z2pGaGVZZEdMQTdyVV80b2RzdWpzWXVEYUhwdGFHZFJYeW9ZR2NqTVRoM0RBSVRHdmxCTnNKblNoSkY4dWdkNGVMbzZQWldpUURYNndaVDd1d3c0YVMyLWh1RU9QaGwzaEM0VFBsV2VPSkxrVjBJNHZSVktZRFFKRzhnYnBCQWZ0NFY3c3cwVEZ0TUhPc2d4N0RqdnJ1LTViYXloWGlGYl91Qk1MV1Q2SE9JQWfSAc8BQVVfeXFMTk41NDBjNXMxN0FmWmxaUU80OUYxUGF3cWc0eGdqRmhlWWRHTEE3clVfNG9kc3Vqc1l1RGFIcHRhR2RSWHlvWUdjak1UaDNEQUlUR3ZsQk5zSm5TaEpGOHVnZDRlTG82UFpXaVFEWDZ3WlQ3dXd3NGFTMi1odUVPUGhsM2hDNFRQbFdlT0pMa1YwSTR2UlZLWURRSkc4Z2JwQkFmdDRWN3N3MFRGdE1IT3NneDdEanZydS01YmF5aFhpRmJfdUJNTFdUNkhPSUFn?oc=5",
    "pay": false
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-   "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-   "date": "2026-12-12T21:05:45+01:00",
-   "resume": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture.",
-   "pay": true
-  },
-  {
-   "src": "franceinfo (Radio France)",
-   "titre": "Le journal de 22h00 du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-22h00/le-journal-de-22h00-du-samedi-12-decembre-2026-7976402",
-   "date": "2026-12-12T21:00:00+00:00",
-   "resume": "",
-   "pay": true
   },
   {
    "src": "franceinfo",
@@ -561,14 +1442,6 @@
    "date": "2026-12-12T20:07:02+00:00",
    "resume": "Arrivée ce samedi 12 décembre dans le département de l’océan Indien où elle est ultra-populaire, la candidate d’extrême droite a consacré le début de son déplacement à sa thématique préférée : l’immigration.",
    "pay": true
-  },
-  {
-   "src": "France Inter",
-   "titre": "\"London Calling\", l’Appel de The Clash",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/et-je-remets-l-album/et-je-remets-l-album-du-samedi-12-decembre-2026-2969382",
-   "date": "2026-12-12T20:04:40+00:00",
-   "resume": "Sorti en décembre 1979, ce troisième album, double, du combo londonien mené par Joe Strummer et Mick Jones oscille entre punk, reggae, rockabilly et ska, et dresse un portrait désabusé du Royaume-Uni thatchérien.",
-   "pay": false
   },
   {
    "src": "ici (ex-France Bleu)",
@@ -619,14 +1492,6 @@
    "pay": true
   },
   {
-   "src": "Le Monde",
-   "titre": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
-   "url": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
-   "date": "2026-12-12T19:33:32+01:00",
-   "resume": "Rentré d’exil samedi 12 décembre, l’artisan de la proclamation d’indépendance unilatérale de 2017 trouve un paysage sociologique et politique très différent de celui qu’il avait laissé, avec un nouveau parti d’extrême droite catalan qui menace Junts, sa formation conservatrice.",
-   "pay": true
-  },
-  {
    "src": "ici (ex-France Bleu)",
    "titre": "Le quota de loups qu'il sera possible d'abattre en 2026 va être relevé de 21 à 23%",
    "url": "https://www.ici.fr/infos/societe/le-quota-de-loups-qu-il-sera-possible-d-abattre-en-2026-va-etre-releve-de-21-a-23-9272616?at_medium=lien_RSS&at_locale=56",
@@ -670,14 +1535,6 @@
    "pay": false
   },
   {
-   "src": "France Inter",
-   "titre": "Est-ce que les manèges existaient avant l'électricité ?",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/les-p-tits-bateaux/les-p-tits-bateaux-du-samedi-12-decembre-2026-7041184",
-   "date": "2026-12-12T19:04:40+00:00",
-   "resume": "Quand tu montes sur un carrousel, il suffit aujourd'hui au forain d'appuyer sur un bouton électrique pour que la musique démarre et que les chevaux se mettent à tourner. Mais Christophe s'est posé une question très intéressante : est-ce que les manèges existaient déjà avant l'électricité ?",
-   "pay": false
-  },
-  {
    "src": "ici (ex-France Bleu)",
    "titre": "“Ils nous ont tout pris\" : un club de fléchettes dans les Ardennes victime d’un cambriolage de plus de 50 000 euros",
    "url": "https://www.ici.fr/grand-est/ardennes-08/donchery/ils-nous-ont-tout-pris-un-club-de-flechettes-dans-les-ardennes-victime-d-un-cambriolage-de-plus-de-50-000-euros-5721951?at_medium=lien_RSS&at_locale=56",
@@ -686,27 +1543,11 @@
    "pay": false
   },
   {
-   "src": "Le Monde",
-   "titre": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
-   "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
-   "date": "2026-12-12T19:02:20+01:00",
-   "resume": "Pendant sa campagne, Ulrich Siegmund, élu mardi élu à la tête du Land, a promis de multiplier les expulsions d’étrangers, d’instaurer des « patrouilles citoyennes » en plus de la police, de réduire la place du passé nazi dans les cours d’histoire et de mettre fin au financement de l’audiovisuel public.",
-   "pay": true
-  },
-  {
    "src": "ici (ex-France Bleu)",
    "titre": "Les chansons préférées de Marie-Claude Pietragalla",
    "url": "https://www.ici.fr/emissions/decibels-l-emission/les-chansons-preferees-de-marie-claude-pietragalla-5535663?at_medium=lien_RSS&at_locale=56",
    "date": "2026-12-12T19:00:00+01:00",
    "resume": "Chaque samedi, dans Décibels, une personnalité se raconte en dix chansons. L'occasion de découvrir son parcours, ses influences et les morceaux qui ont marqué sa vie, pour explorer son univers musical autrement. Aujourd'hui, la danseuse et chorégraphe Marie-Claude Pietragalla se prête au jeu !",
-   "pay": false
-  },
-  {
-   "src": "franceinfo (Radio France)",
-   "titre": "Le 20/minuit du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-20-minuit-du-week-end/le-20-minuit-du-samedi-12-decembre-2026-2088536",
-   "date": "2026-12-12T19:00:00+00:00",
-   "resume": "",
    "pay": false
   },
   {
@@ -730,7 +1571,7 @@
    "titre": "Olivier Martin-Salvan et Thomas Blanchard : \"Avec \"Les Gaulois\", des répliques résonnent fort avec l'actualité\"",
    "url": "https://www.radiofrance.fr/franceculture/podcasts/l-avant-scene/olivier-martin-salvan-et-thomas-blanchard-avec-les-gaulois-des-repliques-resonnent-fort-avec-l-actualite-7972620",
    "date": "2026-12-12T18:46:00+00:00",
-   "resume": "Olivier Martin-Salvan et Thomas Blanchard ont fait une commande à l'autrice Marion Aubert pour être ensemble sur scène, quinze ans après leur rencontre. Ils ont imaginé ensemble \"Les Gaulois\", qui affronte les questions d'identité, de nationalisme, de masculinisme, avec esprit et humour.",
+   "resume": "Olivier Martin-Salvan et Thomas Blanchard ont passé commande à l’autrice Marion Aubert pour être ensemble sur scène, quinze ans après leur rencontre. Ils ont imaginé ensemble “Les Gaulois”, un spectacle qui aborde les questions d’identité, de nationalisme et de masculinisme avec esprit et humour.",
    "pay": false
   },
   {
@@ -739,17 +1580,6 @@
    "url": "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/clermont-ferrand/direct-champions-cup-l-asm-en-deplacement-a-leicester-pour-esperer-un-avenir-dans-la-competition-1800790?at_medium=lien_RSS&at_locale=56",
    "date": "2026-12-12T18:38:55+01:00",
    "resume": "L'ASM Clermont se déplaçait à Leicester ce samedi 12 décembre pour la 2e journée de Champions Cup. Battus à domicile par le Leinster lors de la 1re journée, les Clermontois ont longtemps fait jeu égal mais se sont finalement inclinés en fin de match face au leader du championnat anglais (28-14).",
-   "pay": false
-  },
-  {
-   "src": "Ouest-France",
-   "titre": "Présidentielle : Édouard Philippe était en Mayenne et Ille-et-Vilaine, le candidat « veut prendre son temps pour parler du fond »",
-   "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-edouard-philippe-etait-en-mayenne-et-ille-et-vilaine-le-candidat-veut-prendre-son-temps-pour-parler-du-fond-46e66c8e-f648-11f1-b219-3f5f3696a494",
-   "date": "2026-12-12T18:36:05+00:00",
-   "resume": "Présidentielle : Édouard Philippe était en Mayenne et Ille-et-Vilaine, le candidat « veut prendre son temps pour parler du fond » Ouest-France",
-   "mot": "primaire de la droite Attal Retailleau Lisnard",
-   "ht": true,
-   "url_gnews": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQM0JkMlRURGhVYmV6bWxKc3lRWnc2ejVOU19TNzU3aUdmMTU1LThvMjd2RTRpbV9HZ2RNUTZkSER5OGx3SlhhTG85SXhESHBfdHRtWWZ6QXprbUxnc1phRWlIYldCSTU3Tzg3LUpGRnJxREtCZURlamZQZFRFNlI1aERJMmV1WHluallTQ29kZFh0NlM4bURpZkVJX1FuUHJpT1hsdW9QUzV4UThHYzNoYTNxaDFEVHNKUFVtcE90Zm1QSm5SSFlOV3U0LUJ6dkdqWVRQaGpid05lbFdGWnVNSVo4empBc3ZudzZCX0Y5VXpOSnBWWjZiRW1tMHZZTlEtc1RVUEw1UldMWlR4V2I5azZQRnMxYWpobUtOTzE3cWMySXhCbzl4OHZEUVZ2aGJuRi1WS2tKTQ?oc=5",
    "pay": false
   },
   {
@@ -777,14 +1607,6 @@
    "pay": false
   },
   {
-   "src": "France Inter",
-   "titre": "Comment penser le lien avec les animaux ?",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-telephone-sonne/le-18-20-le-telephone-sonne-du-samedi-12-decembre-2026-7814332",
-   "date": "2026-12-12T18:17:40+00:00",
-   "resume": "Que diraient-ils, si on leur posait les bonnes questions ? Regards croisés ce soir pour en parler entre une philosophe des sciences, Vinciane Despret, spécialiste du comportement animal, et l’écrivain auteur de \"Son odeur Après la pluie\", Cédric Sapin Defour.",
-   "pay": false
-  },
-  {
    "src": "franceinfo",
    "titre": "Certains produits alimentaires sont-ils interdits sur les marchés de Noël ?",
    "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/certains-produits-alimentaires-sont-ils-interdits-sur-les-marches-de-noel_8303997.html#xtor=RSS-3-%5Bsociete%5D",
@@ -801,14 +1623,6 @@
    "pay": true
   },
   {
-   "src": "franceinfo (Radio France)",
-   "titre": "Le journal de 19h00 du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-19h00/le-journal-de-19h00-du-samedi-12-decembre-2026-1432378",
-   "date": "2026-12-12T18:00:00+00:00",
-   "resume": "",
-   "pay": true
-  },
-  {
    "src": "Les Jours",
    "titre": "Bolloré : un faf, une baffe",
    "url": "https://lesjours.fr/obsessions/alerte-secheresse-saison-7/ep15-bollore-claque/?utm_source=rss-feed&utm_medium=RSS&utm_campaign=rss-feed",
@@ -817,27 +1631,11 @@
    "pay": true
   },
   {
-   "src": "France Inter",
-   "titre": "Dans la place du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/dans-la-place/dans-la-place-du-samedi-12-decembre-2026-8137100",
-   "date": "2026-12-12T17:50:10+00:00",
-   "resume": "",
-   "pay": true
-  },
-  {
    "src": "ici (ex-France Bleu)",
    "titre": "Plusieurs milliers de manifestations dans plusieurs villes de France ce samedi pour \"débrancher CNews\"",
    "url": "https://www.ici.fr/infos/medias-people/des-manifestations-dans-plusieurs-villes-de-france-pour-debrancher-cnews-ce-samedi-4140756?at_medium=lien_RSS&at_locale=56",
    "date": "2026-12-12T17:47:27+01:00",
    "resume": "Des manifestations se sont déroulées ce samedi 12 décembre à Marseille, Paris, Nice pour \"débrancher CNews\". Un collectif d'associations demande à l'Arcom de mettre fin à l'autorisation d'émettre de CNews et de procéder à \"la réattribution de son canal TNT\".",
-   "pay": false
-  },
-  {
-   "src": "France Inter",
-   "titre": "Les dangers de l'IA",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-chronique-de-jean-baptiste-toussaint/chronique-de-jean-baptiste-toussaint-du-samedi-12-decembre-2026-2259868",
-   "date": "2026-12-12T17:46:40+00:00",
-   "resume": "Jean-Baptiste Toussaint nous parle d’IA, puisqu’il y a quelques jours, le président de Microsoft, Brad Smith, a alerté sur les dangers qu’elle représente. Selon lui, des agents d'IA commencent à communiquer entre eux dans un langage que les humains ne comprennent pas, appelé \"Neuralese\".",
    "pay": false
   },
   {
@@ -853,7 +1651,7 @@
    "titre": "Osez la transe avec La Chica",
    "url": "https://www.radiofrance.fr/franceculture/podcasts/comme-un-samedi-le-live/osez-la-transe-avec-la-chica-9712624",
    "date": "2026-12-12T17:43:00+00:00",
-   "resume": "Alors que troisième album solo de La Chica est attendu au printemps, l'artiste franco-vénézuélienne livre trois morceaux sur notre petite scène dans une version inédite.",
+   "resume": "Alors que le troisième album solo de La Chica est attendu au printemps, l'artiste franco-vénézuélienne livre trois morceaux sur notre petite scène dans une version inédite.",
    "pay": false
   },
   {
@@ -865,27 +1663,11 @@
    "pay": false
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Essonne : l'homme soupçonné d'avoir grièvement blessé par balle une policière à Athis-Mons présenté à la justice",
-   "url": "https://www.ici.fr/ile-de-france/essonne-91/athis-mons/essonne-l-homme-soupconne-d-avoir-grievement-blesse-par-balle-une-policiere-a-athis-mons-presente-a-la-justice-7675200?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T17:32:02+01:00",
-   "resume": "L'homme soupçonné d'avoir grièvement blessé par balle une policière, jeudi, à Athis-Mons (Essonne) a été déféré ce samedi en vue de sa mise en examen, affirme le parquet d'Évry.",
-   "pay": false
-  },
-  {
    "src": "Courrier international",
    "titre": "Au Soudan, des archéologues exhument une église “plus grande que la Maison-Blanche”",
    "url": "https://www.courrierinternational.com/article/archeologie-au-soudan-des-archeologues-exhument-une-eglise-plus-grande-que-la-maison-blanche_295023",
    "date": "2026-12-12T17:31:55+01:00",
-   "resume": "Une équipe d’archéologues soudano-polonaise a mis un jour des pans d’une immense église, cœur de capitale de l’ancien royaume nubien de Makurie. Une découverte qui rappelle la richesse l’héritage chrétien du Soudan, aujourd’hui déchiré par une sanglante guerre civile.",
-   "pay": true
-  },
-  {
-   "src": "France Inter",
-   "titre": "Eric Fiat, philosophe, auteur de \"La passion. Qu’est-ce que ça change ?\" aux éditions Labor et Fides",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/15-de-plus/15-de-plus-du-samedi-12-decembre-2026-1299625",
-   "date": "2026-12-12T17:28:10+00:00",
-   "resume": "Eric Fiat est philosophe, professeur de philosophie, et il pose la question, il nous pose la question dans cet essai passionnant qui vient de paraître aux éditions Labor et Fides, sur cet état que l’on a tous déjà connu, pour quelqu’un ou quelque chose.",
+   "resume": "Une équipe d’archéologues soudano-polonaise a mis un jour des pans d’une immense église, cœur de capitale de l’ancien royaume nubien de Makurie. Une découverte qui rappelle la richesse de l’héritage chrétien du Soudan, aujourd’hui déchiré par une sanglante guerre civile.",
    "pay": true
   },
   {
@@ -916,22 +1698,6 @@
    "pay": false
   },
   {
-   "src": "franceinfo (Radio France)",
-   "titre": "Paul Personne raconte la fuite du temps",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-l-actu-du-samedi-12-decembre-2026-3205346",
-   "date": "2026-12-12T17:23:00+00:00",
-   "resume": "Dans sa chanson \"Boomerang\", sur son nouvel album, le bluesman français explique se sentir étranger par l'époque présente, comme beaucoup d'autres artistes à beaucoup d'autres époques...",
-   "pay": false
-  },
-  {
-   "src": "France Inter",
-   "titre": "Le génial John Williams",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/dans-le-detail/alix-van-pee-dans-le-detail-du-samedi-12-decembre-2026-3476295",
-   "date": "2026-12-12T17:21:40+00:00",
-   "resume": "On va entrer dans le détail avec Alix Van Pée, qui profite de la période des fêtes pour nous parler d’un film associé à la neige, aux sapins et à la magie. Et en particulier d’un passage de la bande annonce.",
-   "pay": false
-  },
-  {
    "src": "Courrier international",
    "titre": "Aux États-Unis, des écrivains cèdent aux sirènes du mannequinat",
    "url": "https://www.courrierinternational.com/article/litterature-aux-etats-unis-des-ecrivains-cedent-aux-sirenes-du-mannequinat_288426",
@@ -956,28 +1722,12 @@
    "pay": false
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Les gendarmes du Jura lancent un appel à témoins pour retrouver une mineure de 16 ans",
-   "url": "https://www.ici.fr/bourgogne-franche-comte/jura-39/saint-amour/les-gendarmes-du-jura-lancent-un-appel-a-temoins-pour-retrouver-une-mineure-de-16-ans-5371160?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T17:19:27+01:00",
-   "resume": "Les gendarmes du Jura lancent un appel à témoins, ce samedi, pour retrouver Shaïnna, 16 ans. Elle a disparu depuis vendredi 11 décembre sur la commune de Saint-Amour. Toute personne disposant d'informations est invitée à contacter le 17 ou la brigade de gendarmerie de Saint-Amour.",
-   "pay": false
-  },
-  {
    "src": "franceinfo",
    "titre": "Le Code du travail est-il un boulet pour les entreprises ?",
    "url": "https://www.franceinfo.fr/vrai-ou-fake/le-code-du-travail-est-il-un-boulet-pour-les-entreprises_8326794.html#xtor=RSS-3-%5Bpolitique%5D",
    "date": "2026-12-12T17:19:08+01:00",
    "resume": "David Lisnard, candidat Nouvelle Énergie à l’élection présidentielle, pointe souvent le Code du travail. Selon lui, il pèse sur les entreprises et sur l’innovation. La France est-elle vraiment la championne du monde des règles inutiles ? Les équipes de France Télévisions ont vérifié.",
    "pay": false
-  },
-  {
-   "src": "France Inter",
-   "titre": "La 97e édition de Miss France",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/conversation/la-conversation-du-samedi-12-decembre-2026-2072131",
-   "date": "2026-12-12T17:12:10+00:00",
-   "resume": "Ce soir, à 21h10, TF1 diffusera la 97e édition de Miss France en direct de l'Arena Futuroscope, près de Poitiers, il y a 31 candidates. Comment comprendre que ce rendez-vous soit encore plébiscité par des millions de téléspectateurs alors même qu’il est jugé de plus en plus rétrograde ?",
-   "pay": true
   },
   {
    "src": "France Culture",
@@ -996,27 +1746,11 @@
    "pay": true
   },
   {
-   "src": "France Inter",
-   "titre": "Le 18/20 du samedi du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/le-18-20/le-18-20-du-samedi-du-samedi-12-decembre-2026-2038383",
-   "date": "2026-12-12T17:00:00+00:00",
-   "resume": "",
-   "pay": true
-  },
-  {
    "src": "AOC",
    "titre": "Telle est la réalité",
    "url": "https://aoc.media/fiction/2026/12/12/telle-est-la-realite/",
    "date": "2026-12-12T17:00:00+00:00",
    "resume": "Jana Černá vécut une vie folle d’amours, de sexe, d’enfants, d’underground, dans le Prague des années 60. Elle écrit, notamment la biographie de sa mère, Milena Jesenská – « la » Milena, celle des lettres de Kafka –, morte en déportation. Mais aussi Pas dans le cul aujourd’hui et de nombreuses nouvelles. Les Éditions la Baconnière les recueille et un premier volume paraît en janvier prochain, traduit par Hélène Belletto-Sussel. C’est sans pitié. L’article Telle est la réalité est apparu en premi",
-   "pay": true
-  },
-  {
-   "src": "franceinfo (Radio France)",
-   "titre": "Le journal de 18h00 du samedi 12 décembre 2026",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-18h00/le-journal-de-18h00-du-samedi-12-decembre-2026-8249861",
-   "date": "2026-12-12T17:00:00+00:00",
-   "resume": "",
    "pay": true
   },
   {
@@ -1028,28 +1762,12 @@
    "pay": false
   },
   {
-   "src": "franceinfo (Radio France)",
-   "titre": "\"Nourrices\", un thriller historique autour de l'industrie nourricière",
-   "url": "https://www.radiofrance.fr/franceinfo/podcasts/l-empire-des-series/l-empire-des-series-du-samedi-12-decembre-2026-5354710",
-   "date": "2026-12-12T16:55:00+00:00",
-   "resume": "À la fin du XIXe siècle, des femmes pauvres quittent le Morvan pour allaiter les enfants des bourgeois parisiens. Avec \"Nourrices\", un thriller historique en six épisodes, France.tv dévoile une industrie méconnue où les femmes sont triées comme du bétail.",
-   "pay": false
-  },
-  {
    "src": "Le Grand Continent",
    "titre": "La Russie cible le débat démocratique européen avec des opérations d’ingérence",
    "url": "https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/",
    "date": "2026-12-12T16:53:44+00:00",
    "resume": "Du 5 au 11 décembre, la revue a recensé 12 actions hostiles contre l'Europe L’article La Russie cible le débat démocratique européen avec des opérations d’ingérence est apparu en premier sur Le Grand Continent .",
    "pay": true
-  },
-  {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Mont-Saint-Michel : un car touristique transportant 68 personnes s'est renversé, aucun blessé",
-   "url": "https://www.ici.fr/normandie/manche-50/le-mont-saint-michel/mont-saint-michel-accident-d-un-car-touristique-transportant-68-personnes-7943657?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T16:46:27+01:00",
-   "resume": "Un bus transportant 68 touristes se rendant au Mont-Saint-Michel s'est renversé sur son flanc droit ce samedi 12 décembre, sur la RD 275, au lieu-dit les Rives sur la commune de Beauvoir. L'accident s'est produit vers midi. Aucun blessé n'est à déplorer.",
-   "pay": false
   },
   {
    "src": "Courrier international",
@@ -1084,27 +1802,11 @@
    "pay": true
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "En hommage à Louis, mort à 17 ans fauché par une voiture, ses parents organisent une course ce dimanche à La Flèche",
-   "url": "https://www.ici.fr/pays-de-la-loire/sarthe-72/la-fleche/en-hommage-a-louis-mort-a-17-ans-fauche-par-une-voiture-ses-parents-organisent-une-course-dimanche-a-la-fleche-3942809?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T16:08:38+01:00",
-   "resume": "Une course de 6 kilomètres est organisée ce dimanche 13 décembre à La Flèche (Sarthe) en hommage à Louis, ce jeune de 17 ans mort fauché par une voiture à Baugé-en-Anjou (Maine-et-Loire) début octobre alors qu'il rentrait d'une soirée. Ce sont les parents du jeune garçon qui en sont à l'initiative.",
-   "pay": false
-  },
-  {
    "src": "Courrier international",
    "titre": "Le gouvernement belge de Bart De Wever tombe, faute d’accord sur le budget",
    "url": "https://www.courrierinternational.com/article/politique-le-gouvernement-belge-de-bart-de-wever-tombe-faute-d-accord-sur-le-budget_295056",
    "date": "2026-12-12T16:02:17+01:00",
    "resume": "Le Premier ministre belge s’est rendu chez le roi ce 12 décembre pour présenter sa démission. Au bout de trois mois de tractations, il conclut à un échec : son gouvernement de coalition n’est pas parvenu à s’accorder sur un budget.",
-   "pay": true
-  },
-  {
-   "src": "Le Monde",
-   "titre": "« Le bitcoin n’a tenu aucune de ses promesses profondes, l’effondrement ne fait que commencer »",
-   "url": "https://www.lemonde.fr/idees/article/2026/12/12/le-bitcoin-n-a-tenu-aucune-de-ses-promesses-profondes-l-effondrement-ne-fait-que-commencer_6821179_3232.html",
-   "date": "2026-12-12T16:00:09+01:00",
-   "resume": "L’économiste Nicolas Dufrêne estime, dans une tribune au « Monde », que, à l’image de la bulle spéculative sur les tulipes hollandaises en 1637, celle du bitcoin a éclaté, car la plus-value économique et sociale de la cryptomonnaie est demeurée nulle.",
    "pay": true
   },
   {
@@ -1124,14 +1826,6 @@
    "pay": true
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Mort de Valentin à Nîmes : une semaine après, la procureure de la république fait un nouveau point sur l'enquête",
-   "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-a-nimes-une-semaine-apres-le-point-sur-l-enquete-selon-la-procureure-de-la-republique-9064060?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T15:56:01+01:00",
-   "resume": "Une semaine après la mort de Valentin, poignardé à Nîmes, la procureure de la République apporte de nouvelles précisions sur l'enquête. Le parquet confirme également l'ouverture d'une information judiciaire pour viol visant le défunt qui contestait les faits. Ici Gard Lozère fait le point.",
-   "pay": false
-  },
-  {
    "src": "RTS",
    "titre": "\"La grimpe, école du lâcher-prise\" de Caroline Christinaz remporte le Champignac d'or 2026",
    "url": "https://www.rts.ch/info/suisse/2026/article/champignac-d-or-2026-caroline-christinaz-remporte-le-prix-29446144.html?rts_source=rss_t",
@@ -1145,14 +1839,6 @@
    "url": "https://www.humanite.fr/politique/belgique/belgique-le-premier-ministre-conservateur-bart-de-weverle-demissionne-le-gouvernement-conservateur-chute-faute-daccord-sur-le-budget",
    "date": "2026-12-12T15:34:16+00:00",
    "resume": "Le Roi Philippe de Belgique a accepté, ce 12 décembre, la démission du premier ministre conservateur Bart de Wever. Ce dernier avait déjà tenté de jeter l’éponge, en novembre, sur fond de crise politique et budgétaire.",
-   "pay": true
-  },
-  {
-   "src": "Le Monde",
-   "titre": "Ce que l’on sait des violentes déflagrations survenues dans une usine d’explosifs près de Belgrade, en Serbie, qui a fait 11 morts et 1 600 blessés",
-   "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html",
-   "date": "2026-12-12T15:33:28+01:00",
-   "resume": "Une « énorme explosion » et une « série de détonations extrêmement puissantes » ont eu lieu, dans la nuit de samedi à dimanche, dans l’usine Prva Iskra. La Serbie a décrété un deuil national de trois jours.",
    "pay": true
   },
   {
@@ -1180,20 +1866,12 @@
    "pay": false
   },
   {
-   "src": "France Inter",
-   "titre": "La ballade d'Alma Rechtman",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-ballade/la-ballade-du-samedi-12-decembre-2026-5765870",
-   "date": "2026-12-12T15:04:40+00:00",
-   "resume": "L'autrice compositrice et interprète présente \"La maison s'effondre\", un EP de 8 titres au charme hypnotique. Pour conclure cette ballade hivernale, un avant-goût des fêtes avec un titre joué en live, rien que pour vous.",
-   "pay": false
-  },
-  {
    "src": "franceinfo",
    "titre": "Périscolaire : les raisons d'un scandale",
    "url": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/periscolaire-les-raisons-d-un-scandale_8326668.html#xtor=RSS-3-%5Bsociete%5D",
    "date": "2026-12-12T15:00:02+01:00",
    "resume": "Le scandale du périscolaire à Paris prend de l’ampleur avec la suspension de deux nouveaux agents. Plus de 280 animateurs sont désormais concernés, dont 108 pour des soupçons de violences sexuelles sur des enfants. Les familles et les associations dénoncent la lenteur des procédures et réclament que toute la lumière soit faite sur cette affaire.",
-   "pay": true
+   "pay": false
   },
   {
    "src": "France Culture",
@@ -1260,14 +1938,6 @@
    "pay": false
   },
   {
-   "src": "France Inter",
-   "titre": "\"C'est une honte\" : les habitants du quartier Barriol à Arles risquent de perdre leur bureau de poste",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/c-est-une-honte-les-habitants-du-quartier-barriol-a-arles-risquent-de-perdre-leur-bureau-de-poste-9000140",
-   "date": "2026-12-12T14:24:00+00:00",
-   "resume": "La Poste s'apprête à transformer près de 450 bureaux de poste en agence postale d'ici 2027 entraînant la disparition de nombreux services, bancaires et sociaux notamment. Les communes rurales et les quartiers prioritaires sont les territoires les plus touchés.",
-   "pay": false
-  },
-  {
    "src": "La Gazette de Nîmes",
    "titre": "Nîmes. L'interdiction préfectorale d'un rassemblement non-déclaré pour Valentin est maintenue par le tribunal",
    "url": "https://www.lagazettedenimes.fr/justice/2026-12-12-nimes-l-interdiction-prefectorale-d-un-rassemblement-non-declare-pour-valentin-est-maintenue-par-le-tribunal/",
@@ -1327,14 +1997,6 @@
    "pay": true
   },
   {
-   "src": "France Inter",
-   "titre": "Clic clac Avec Vincent Delerm, Stephen Desberg et Colette Fellous",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/la-librairie-francophone/la-librairie-francophone-du-samedi-12-decembre-2026-8821298",
-   "date": "2026-12-12T13:04:40+00:00",
-   "resume": "Au programme : Dolce vita, Jean-Paul Belmondo, Love Chirac, les Nymphéas et une petite robe à fleurs rouges et jaunes achetée rue de Sèvres…",
-   "pay": true
-  },
-  {
    "src": "L'Humanité",
    "titre": "« L’Iran raconté par ses femmes », « Le cadeau », « Élysée-Matignon » : trois documentaires à ne pas manquer",
    "url": "https://www.humanite.fr/medias/arte/liran-raconte-par-ses-femmes-le-cadeau-elysee-matignon-trois-documentaires-a-ne-pas-manquer",
@@ -1346,8 +2008,8 @@
    "src": "Courrier international",
    "titre": "En Chine, le succès d’un spectacle prisé des femmes à l’origine d’un nouvel essor du divertissement",
    "url": "https://www.courrierinternational.com/article/societe-en-chine-le-succes-d-un-spectacle-prise-des-femmes-a-l-origine-d-un-nouvel-essor-du-divertissement_294909",
-   "date": "2026-12-12T13:00:09+01:00",
-   "resume": "Dans un secteur du spectacle en pleine crise en Chine, une troupe de danse entièrement masculine a réussi à séduire un public majoritairement féminin. Les médias chinois évoquent une “économie du charme masculin”, s’adressant au “regard féminin”. Mais sous le feu des critiques des médias officiels, ce phénomène peut-il durer ?",
+   "date": "2026-12-12T13:00:05+01:00",
+   "resume": "Dans un secteur du spectacle en pleine mutation en Chine, une troupe de danse entièrement masculine a réussi à séduire un public majoritairement féminin. Les médias chinois évoquent une “économie du charme masculin”, s’adressant au “regard féminin”. Mais sous le feu des critiques des médias officiels, ce phénomène peut-il durer ?",
    "pay": true
   },
   {
@@ -1375,27 +2037,11 @@
    "pay": true
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Une famille gestionnaire d'un camping interpellée pour traite d'êtres humains à Saint-Cyr-sur-Mer dans le Var",
-   "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/saint-cyr-sur-mer/une-famille-gestionnaire-d-un-camping-interpellee-pour-traite-d-etres-humains-a-saint-cyr-sur-mer-var-8109510?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:47:03+01:00",
-   "resume": "Une famille originaire de Saint-Cyr-sur-Mer (Var) a été interpellée le 7 décembre. Gestionnaires d'un camping, ils ont accueilli depuis 2022 des personnes en situation irrégulière dans des conditions sanitaires très dégradées, précise le parquet de Toulon.",
-   "pay": false
-  },
-  {
    "src": "France Culture",
    "titre": "David Lynch en trois mouvements",
    "url": "https://www.radiofrance.fr/franceculture/podcasts/grand-angle/david-lynch-en-trois-mouvements-6574651",
    "date": "2026-12-12T12:45:00+00:00",
    "resume": "Une traversée de l'œuvre de David Lynch, de l'apprenti réalisateur de courts métrages au présentateur de bulletins météo, en passant par sa consécration planétaire, avec le critique Thierry Jousse, l'essayiste Pacôme Thiellement et le compositeur Olivier Mellano.",
-   "pay": false
-  },
-  {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Un moniteur de ski est mort à Tignes, la piste d'une avalanche envisagée",
-   "url": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/tignes/un-moniteur-de-ski-est-mort-a-tignes-la-piste-d-une-avalanche-envisagee-9860510?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:37:24+01:00",
-   "resume": "Un moniteur de ski est mort à Tignes, a appris ICI Pays de Savoie. Il faisait du hors-piste ce vendredi, quand il a disparu. Les recherches ont duré pendant trois heures, mais son corps a été retrouvé dans la nuit de vendredi à samedi. La piste d'une avalanche est envisagée.",
    "pay": false
   },
   {
@@ -1407,20 +2053,11 @@
    "pay": true
   },
   {
-   "src": "FSU",
-   "titre": "OGLP_rapport.pdf",
-   "url": "https://fsu33.fsu.fr/?pdfemb-data=eyJ1cmwiOiJodHRwczpcL1wvZnN1MzMuZnN1LmZyXC93cC1jb250ZW50XC91cGxvYWRzXC9zaXRlc1wvODdcLzIwMTlcLzA1XC9PR0xQX3JhcHBvcnQucGRmIiwidGl0bGUiOiJPR0xQX3JhcHBvcnQiLCJpbmRleCI6MSwicGRmSUQiOjB9",
-   "date": "2026-12-12T12:32:28+00:00",
-   "resume": "OGLP_rapport.pdf fsu 33",
-   "url_gnews": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNczRRT0ZPZHNfZXRDTE5hY2VoR0xEdnZKc1hrVUM1UkZtRkJ5dlpPOUNrTHNVVVFpd2N4eG9pUG8xT3RaZ0ZlWi0tb2RkNzAtZFRyUDJrSjE2UHJleDUteWxPOTAydVVfLW95Y1VfYzZoQVl6WU9nZFktTFBxQlZRY1JicktKbU00aFk1dGF6Zk9McEdRc19wcnNCa1d0NFVEOW53V0xkRW5QdmxidGs3WFRqUlhPREY3ZGRhWElSczVLT0w1dldfN0hNQXRITWl6QmZENFdtd1k0eFdRS3p2S0NaLXo0QWh4YUdSMWt4M3dESHpoR0VURXlFWHE1SldEU2tkQ0p6al9EZmxyRnhfU3NqWkp5YjZhUmVQek1UWk4yUmx3LWs3a2g0dDNKaHZaVU1kUWFmbWRuZw?oc=5",
-   "pay": false
-  },
-  {
    "src": "France Culture",
    "titre": "Olivier Mellano : \"avec \"In My Head\", j'ai voulu reconvoquer tout l'univers de Lynch à travers l'énergie musicale\"",
    "url": "https://www.radiofrance.fr/franceculture/podcasts/le-film-de-la-semaine/in-my-head-d-olivier-mellano-9829590",
    "date": "2026-12-12T12:32:00+00:00",
-   "resume": "Ce qui reste pour toujours dans nos tête de David Lynch, avec les images qui ont à jamais brulé nos rétines, ce sont les musiques de ses films, inquiétantes et capiteuses. Le compositeur, improvisateur et guitariste Olivier Mellano en a tiré un fascinant et chamanique spectacle, \"In My Head \".",
+   "resume": "Ce qui reste pour toujours dans nos têtes de David Lynch, avec les images qui ont à jamais brûlé nos rétines, ce sont les musiques de ses films, inquiétantes et capiteuses. Le compositeur, improvisateur et guitariste Olivier Mellano en a tiré un fascinant et chamanique spectacle, “In My Head”.",
    "pay": false
   },
   {
@@ -1432,51 +2069,11 @@
    "pay": false
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "EN IMAGES - Projections, illuminations, feux d'artifice : notre sélection des plus beaux spectacles lumineux de Noël",
-   "url": "https://www.ici.fr/infos/culture-loisirs/en-images-projections-illuminations-feux-d-artifice-les-plus-beaux-spectacles-lumineux-de-noel-pres-de-chez-vous-4037526?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:23:34+01:00",
-   "resume": "Les fêtes de Noël sont synonymes de lumière et de fééries. À travers la France, de nombreuses villes et villages proposent pour la fin d'année des spectacles et des illuminations gratuites. Laissez-vous guider, avec ICI.",
-   "pay": false
-  },
-  {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Après neuf ans d'exil, Carles Puigdemont de retour en Catalogne",
-   "url": "https://www.ici.fr/occitanie/pyrenees-orientales-66/apres-neuf-ans-d-exil-carles-puigdemont-de-retour-en-catalogne-2986400?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:22:23+01:00",
-   "resume": "Le dirigeant indépendantiste catalan Carles Puigdemont est rentré ce samedi à Barcelone, neuf ans après son départ, à la suite de la tentative avortée de sécession de la Catalogne.",
-   "pay": false
-  },
-  {
-   "src": "France Inter",
-   "titre": "Sylvie Vartan : \"Je ne peux pas arrêter, j'ai besoin de ça\"",
-   "url": "https://www.radiofrance.fr/franceinter/podcasts/les-ailes-de-geant/les-ailes-de-geant-du-samedi-12-decembre-2026-8318220",
-   "date": "2026-12-12T12:19:50+00:00",
-   "resume": "Sylvie Vartan revient sur sa longue carrière de chanteuse et d'artiste, évoquant ses débuts, ses spectacles et son rapport intime avec le public.",
-   "pay": false
-  },
-  {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Une enquête ouverte après l'agression du directeur de Polytech Lille et de deux enseignants, en marge des blocages",
-   "url": "https://www.ici.fr/hauts-de-france/nord-59/lille/une-enquete-ouverte-apres-l-agression-du-directeur-de-polytech-lille-et-de-deux-enseignants-en-marge-des-blocages-2779219?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:19:25+01:00",
-   "resume": "Le parquet de Lille a ouvert une enquête pour violences aggravées après l'agression du directeur de Polytech Lille et de deux enseignants, lundi 7 décembre. Les faits se sont déroulés en marge de tentatives de blocage de cette école d'ingénieurs de l'université de Lille.",
-   "pay": false
-  },
-  {
    "src": "franceinfo",
    "titre": "Avec David Lisnard, \"Nous allons transformer l'État\" promet Hervé Novelli, coordinateur du projet présidentiel de David Lisnard",
    "url": "https://www.franceinfo.fr/elections/avec-david-lisnard-nous-allons-transformer-l-etat-promet-herve-novelli-coordinateur-du-projet-presidentiel-de-david-lisnard_8326590.html#xtor=RSS-3-%5Bpolitique%5D",
    "date": "2026-12-12T12:16:18+01:00",
    "resume": "Le \"cœur du projet\" de David Lisnard pour la présidentielle de 2027 est \"la réforme de la gouvernance du pays\", explique Hervé Novelli, coordinateur du projet présidentiel de David Lisnard et invité du \"8h30 franceinfo\" samedi 12 décembre. Ce projet comporte notamment des suppressions de postes de fonctionnaires, des suppressions de normes inutiles, une simplification du droit du travail, détaille-t-il.",
-   "pay": false
-  },
-  {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Willy vient déjeuner chez vous",
-   "url": "https://www.ici.fr/emissions/willy-rovelli-vient-dejeuner-chez-vous/willy-vient-dejeuner-chez-vous-6921629?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T12:05:00+01:00",
-   "resume": "Depuis les locaux d'ICI Provence à Aix-en-Provence, Willy est aux commandes de votre talk-show du midi",
    "pay": false
   },
   {
@@ -1512,35 +2109,11 @@
    "pay": false
   },
   {
-   "src": "ici (ex-France Bleu)",
-   "titre": "Abattu au pied de son immeuble : un homme de 38 ans tué par plusieurs balles à Toulouse",
-   "url": "https://www.ici.fr/occitanie/haute-garonne-31/toulouse/abattu-au-pied-de-son-immeuble-un-homme-de-38-ans-tue-par-plusieurs-balles-a-toulouse-4047037?at_medium=lien_RSS&at_locale=56",
-   "date": "2026-12-12T11:34:36+01:00",
-   "resume": "Un homme de 38 ans est mort, touché par plusieurs balles, ce samedi matin tôt, à La Reynerie à Toulouse. La victime était au pied de sa résidence quand il a été abattu. Une enquête est ouverte sur demande du parquet de Toulouse.",
-   "pay": false
-  },
-  {
    "src": "Libération",
    "titre": "Derrière l’appel à une mobilisation massive samedi 19 décembre sur les réseaux sociaux, la participation dans la rue encore incertaine",
    "url": "https://www.liberation.fr/societe/derriere-lappel-a-une-mobilisation-massive-samedi-19-decembre-sur-les-reseaux-sociaux-la-participation-dans-la-rue-encore-incertaine-20261211_GAVYQEU37ZGZ5BE5UFUYT6U7JQ/",
    "date": "2026-12-12T11:33:22+00:00",
    "resume": "Plus de 1 100 actions sont recensées par les gilets jaunes le premier jour des vacances de Noël, pour relancer la contestation. Mais à une semaine du jour J, l’ampleur du phénomène est encore difficile à évaluer, y compris par les autorités.",
-   "pay": true
-  },
-  {
-   "src": "France Culture",
-   "titre": "Serbie : au moins 1 000 blessés après une déflagration dans une usine d'explosifs",
-   "url": "https://www.radiofrance.fr/franceculture/podcasts/journal-de-12h30/journal-de-12h30-du-samedi-12-decembre-2026-9927256",
-   "date": "2026-12-12T11:30:00+00:00",
-   "resume": "Les causes de l'explosion de cette usine de munitions du village de Baric sont pour l'instant inconnues. Plusieurs personnes sont mortes et plus de 1 000 personnes blessées ont été prises en charge dans les établissements de santé de Belgrade selon le Ministère de la santé serbe.",
-   "pay": false
-  },
-  {
-   "src": "Mediapart",
-   "titre": "Une violente déflagration dans une usine d’explosifs en Serbie fait 11 morts et 1 600 blessés",
-   "url": "https://www.mediapart.fr/journal/international/121226/une-violente-deflagration-dans-une-usine-d-explosifs-en-serbie-fait-11-morts-et-1-600-blesses",
-   "date": "2026-12-12T11:22:21+01:00",
-   "resume": "Dans la nuit de vendredi à samedi, des déflagrations dans une usine d’explosifs située près de Belgrade ont fait 11 morts et au moins 1 600 blessés.",
    "pay": true
   },
   {
@@ -1598,14 +2171,6 @@
    "date": "2026-12-12T11:00:00+00:00",
    "resume": "À l'occasion de la sortie de leur nouvel album \"Vous allez adorer\", conçu en collaboration avec le pianiste Chilly Gonzales et le producteur Renaud Letang, Ekoué, Hamé et Le Bavar du groupe La Rumeur reviennent sur trois décennies d'engagement musical et politique.",
    "pay": true
-  },
-  {
-   "src": "France Culture",
-   "titre": "Bioéthique : comment s'adapter aux avancées de la science et aux évolutions de la société ? avec JF. Delfraissy",
-   "url": "https://www.radiofrance.fr/franceculture/podcasts/carnets-de-sante/bioethique-comment-s-adapter-aux-avancees-de-la-science-et-aux-evolutions-de-la-societe-avec-jf-delfraissy-8562601",
-   "date": "2026-12-12T11:00:00+00:00",
-   "resume": "Génétique, intelligence artificielle, don d'organes et xénogreffes, le Comité consultatif national d'éthique trace les contours de la médecine de demain dans son nouvel avis. Comment concilier progrès technologiques, contraintes financières et justice sociale pour les générations futures ?",
-   "pay": false
   },
   {
    "src": "L'Humanité",
@@ -1736,14 +2301,6 @@
    "pay": true
   },
   {
-   "src": "Le Monde",
-   "titre": "Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax",
-   "url": "https://www.lemonde.fr/m-le-mag/article/2026/12/12/epidemie-de-rougeole-aux-etats-unis-chez-les-amish-les-ravages-du-virus-et-des-antivax_6821110_4500055.html",
-   "date": "2026-12-12T06:00:09+01:00",
-   "resume": "La rougeole est de retour aux Etats-Unis, où elle a fait une vingtaine de morts depuis 2025. La Pennsylvanie est en première ligne de cette flambée de l’épidémie. Les communautés amish qui y vivent sont pointées du doigt alors que leur résistance à la vaccination s’explique moins par des raisons religieuses que par la diffusion des discours complotistes de l’administration Trump.",
-   "pay": true
-  },
-  {
    "src": "La Nouvelle République Algérie",
    "titre": "Plus de 1.000 élèves exclus définitivement",
    "url": "https://www.lnr-dz.com/2026/12/12/plus-de-1-000-eleves-exclus-definitivement/",
@@ -1847,37 +2404,6 @@
    "mot": "manifestation 1er décembre syndicats",
    "ht": true,
    "url_gnews": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbDFIcUI3LURieF94RHJBT2NMY1Z1SktyWmpRQmcyTGVRMlo4c0tya1NFSjFTcEpWN2tCZ0p0anNWczh2dXJlMVpzUVJIa2JkbEQ0M0ZjZmZjRTZBMXo0OU1pZGJBdnhCZVVVay0tazhjVVJLY3ZGN1VVdVNIc2hQU3l3QzYtQUZPSUctZ3p1ZTByaFlfR294ZjZWaE1lbzdsN2ZVTmkwOHZvSV9lUFRYYUJwVXJPQ2VRSngxOFU5Zjc2NVdIV1o1a2dGQ0FVM2tSWDVENTNYcFc0T0VBbDBF?oc=5",
-   "pay": false
-  },
-  {
-   "src": "Amnesty International France",
-   "titre": "Tunisie: Libérez Saadia Mosbah",
-   "url": "https://www.amnesty.fr/communiques/tunisie-liberez-saadia-mosbah/",
-   "date": "2026-12-11T08:26:39+00:00",
-   "resume": "Tunisie: Libérez Saadia Mosbah Amnesty International France",
-   "url_gnews": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02SUZ6aGJWR3hmQ0tNU29DZWZuaUZ2dUN5Z0g5U2dEX1dNZ1l6bkx4RENYZmNoekEzQXlOME1GSzhsd1ZsaFk2S0VyRUR0MmJhWGMzM1FRU0g3ZGlFVnp1Mk9hOUxFMFZjeXNpaF9BNnNRanM?oc=5",
-   "pay": false
-  },
-  {
-   "src": "France 3 Régions",
-   "titre": "Un militant écologiste assigné à résidence un jour de manifestation, \"on franchit une ligne rouge\"",
-   "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/un-militant-ecologiste-assigne-a-residence-un-jour-de-manifestation-on-franchit-une-ligne-rouge-3448200.html",
-   "date": "2026-12-11T08:00:00+00:00",
-   "resume": "Un militant écologiste assigné à résidence un jour de manifestation, \"on franchit une ligne rouge\" France 3 Régions",
-   "mot": "MICAS mesure individuelle de contrôle administratif",
-   "ht": true,
-   "url_gnews": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNDV4R2ZKY3AzaS1oQ0pVMTRXcTJGZEhEOHJXRlE2QjBUU1c4V2RGQy1vS3NTRkVFbW45Sko5MlRXZkU1UkdlaVR6YkNKR2tjUjNkakxlM256TzcwOHFoTkZHcmhCb3FHTUo0OEU1QUszM1Z3bG1CdlltNkNCUGlUY3hRaFJsREN0UVFDU2l6eVYwaVdRQ3E0U2hucGxDWnU2NEh5Z21jTGM5MmIzRFZZWElfelFNMU5LMThrWXZSTWYxZjlGbWI5QS1wTF9Sd2d5emtQSGg0dVZGRUlTUFZFUllua1RNRmV5dlFrQXg4NXVRcms0Rjktd1hn?oc=5",
-   "pay": false
-  },
-  {
-   "src": "Sud Ouest",
-   "titre": "Violences policières : « Rappelez à l’ordre vos forces de l’ordre ! » les journalistes demandent à Nuñez le respect du droit d’informer en manifestation",
-   "url": "https://www.sudouest.fr/faits-divers/violences-policieres-rappelez-a-l-ordre-vos-forces-de-l-ordre-les-journalistes-demandent-a-nunez-le-respect-du-droit-d-informer-en-manifestation-31502811.php",
-   "date": "2026-12-11T08:00:00+00:00",
-   "resume": "Violences policières : « Rappelez à l’ordre vos forces de l’ordre ! » les journalistes demandent à Nuñez le respect du droit d’informer en manifestation Sud Ouest",
-   "mot": "liberté de la presse journalistes agressions",
-   "ht": true,
-   "url_gnews": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOX2VDaXNueDhQM2lRdnZkVG9XU19IZC1JTnEyNzU5eElqaUdpSWNkMldZaERaT2VXY1lueHBuR180VF9nWnRtc19zb3BMZUdWUU5TZWVlLVM2ZDNXRlF5YlJRM3FEeUhJSnhaQXFTcEo4bzhwelJDVFBua3VEY0pqaGJLVk9DbDdhazFkaDNBLUlvMEMweTRrU0R0bUxrMjcyRFhIdEVOaGQxSHV4NGxlc1FWUXE1ZUV1TzdrWnNJY0hHM29laTlJcmx2Y1R2Wk9veGhFNGFLcVlxcTVaZmlsOEt2Rms1SmU5ZTFYNWs0Qmx5eTkxdzFTUEZGYnE1aHRXUXI5WVgwT05SNzFpZkNtaHJfNGFYV3Y4Mmo1U0VkZw?oc=5",
    "pay": false
   },
   {
